@@ -1,0 +1,109 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Aayush Raj — Resume</title>
+  <link rel="stylesheet" href="./resume.css" />
+</head>
+<body>
+  <main class="page">
+    <header class="header">
+      <div class="identity">
+        <h1>Aayush Raj</h1>
+        <p class="role">Full-Stack &amp; Mobile Developer</p>
+      </div>
+      <ul class="contact" aria-label="Contact">
+        <li>Delhi, India</li>
+        <li><a href="mailto:aayushraj070707@gmail.com">aayushraj070707@gmail.com</a></li>
+        <li><a href="https://github.com/Aayush-Raj07">github.com/Aayush-Raj07</a></li>
+        <li><a href="https://www.linkedin.com/in/aayushraj08/">linkedin.com/in/aayushraj08</a></li>
+      </ul>
+    </header>
+
+    <section class="section">
+      <h2>Summary</h2>
+      <p class="summary">
+        Full-stack developer and Computer Science (AI &amp; ML) undergraduate who ships complete products end to end — UI, APIs, databases, tests, CI/CD and signed Android releases. Built three shipped applications spanning AI-powered web platforms, local-first PWAs and offline-first Android apps. Open to software engineering internships.
+      </p>
+    </section>
+
+    <section class="section">
+      <h2>Education</h2>
+      <div class="edu-row">
+        <p><strong>Newton School of Technology</strong> — B.Tech, Computer Science &amp; Engineering (AI &amp; ML)</p>
+      </div>
+    </section>
+
+    <section class="section">
+      <h2>Technical Skills</h2>
+      <dl class="skills">
+        <div><dt>Languages</dt><dd>TypeScript, JavaScript, Python, C++, SQL, HTML/CSS</dd></div>
+        <div><dt>Web</dt><dd>React, Next.js 16 (App Router), Vite, Tailwind CSS</dd></div>
+        <div><dt>Mobile</dt><dd>React Native, Expo SDK 58, Expo Router, Capacitor, EAS Build (Android APK)</dd></div>
+        <div><dt>Backend &amp; Data</dt><dd>Node.js, PostgreSQL (Neon), Drizzle ORM, SQLite, Zod, REST APIs</dd></div>
+        <div><dt>AI &amp; Cloud</dt><dd>Gemini Vision, OpenWeatherMap API, Resend, Vercel, Vercel Cron, GitHub Actions, Git/GitHub</dd></div>
+      </dl>
+    </section>
+
+    <section class="section">
+      <h2>Selected Projects</h2>
+
+      <article class="project">
+        <div class="project-head">
+          <h3>CropCareAI <span class="project-type">· AI Plant Care Platform</span></h3>
+          <p class="project-links">
+            <a href="https://cropcare-ai-topaz.vercel.app/">cropcare-ai-topaz.vercel.app ↗</a>
+            <span>·</span>
+            <a href="https://github.com/Aayush-Raj07/cropcare-ai">GitHub ↗</a>
+          </p>
+        </div>
+        <p class="stack">Next.js 16 · React 19 · TypeScript · Tailwind CSS v4 · Gemini Vision · PostgreSQL (Neon) · Drizzle ORM · Resend · Vercel</p>
+        <ul>
+          <li>Built an AI-powered plant care platform end to end that converts a crop photo into a diagnosis, 0–100 health score and organic/chemical treatment plan across 50+ crop types.</li>
+          <li>Integrated Gemini Vision with live weather from OpenWeatherMap for location-aware advice; added searchable PostgreSQL history, printable reports and weekly Resend email reminders on a cron-protected Vercel job.</li>
+          <li>Shipped a responsive seven-language interface (English + six Indian languages) with voice input and geolocation helpers; deployed on Vercel with GitHub Actions CI/CD.</li>
+        </ul>
+      </article>
+
+      <article class="project">
+        <div class="project-head">
+          <h3>FocusHero <span class="project-type">· Local-First Time &amp; Habit Tracker</span></h3>
+          <p class="project-links">
+            <a href="https://focushero-omega.vercel.app/">focushero-omega.vercel.app ↗</a>
+            <span>·</span>
+            <a href="https://github.com/Aayush-Raj07/FocusHero/raw/master/FocusHero.apk">APK ↓</a>
+            <span>·</span>
+            <a href="https://github.com/Aayush-Raj07/FocusHero">GitHub ↗</a>
+          </p>
+        </div>
+        <p class="stack">React 18 · Vite · TypeScript · Capacitor 8 · PWA · Vitest · Vercel</p>
+        <ul>
+          <li>Built a local-first yearly time and habit tracker end to end as a web/PWA and Android app; shipped a live Vercel demo and signed Capacitor release APK (v1.0.0).</li>
+          <li>Designed per-activity Monday-first heatmaps normalized to each activity's daily target, with timers, manual logging, target history, streaks, daily reviews, reminders, count tracking, emoji picker, insights and JSON/CSV backup.</li>
+          <li>Wrote 54 Vitest tests across 6 suites covering heatmap scaling, stats, dates, backup, timers and store logic; kept TypeScript typecheck and Vite production build green.</li>
+        </ul>
+      </article>
+
+      <article class="project">
+        <div class="project-head">
+          <h3>Len-Den <span class="project-type">· Offline-First Personal Money Ledger</span></h3>
+          <p class="project-links">
+            <a href="https://github.com/Aayush-Raj07/Lenden/releases/latest/download/LenDen.apk">LenDen.apk ↓</a>
+            <span>·</span>
+            <a href="https://github.com/Aayush-Raj07/Lenden">GitHub ↗</a>
+          </p>
+        </div>
+        <p class="stack">React Native · Expo SDK 58 · TypeScript · expo-sqlite · Zod · Jest · EAS Build</p>
+        <ul>
+          <li>Built an offline-first personal money ledger end to end for loans, repayments and group expenses; shipped a signed v1.2.0 APK through EAS Build and GitHub Releases.</li>
+          <li>Engineered integer-paise accounting with partial settlements, overpayment handling and equal-split remainder allocation; verified with 49 Jest tests across accounting, database and parsing logic.</li>
+          <li>Built a deterministic UPI receipt text parser (amount, direction, counterparty, UPI ID, reference ID, date) with friend matching and duplicate warnings, plus CSV export, Zod-validated versioned JSON backup/restore and local erase.</li>
+        </ul>
+      </article>
+    </section>
+
+    <p class="footnote">Portfolio: <a href="https://aayush-raj-portfolio.vercel.app">aayush-raj-portfolio.vercel.app</a> · All projects designed, built and shipped independently.</p>
+  </main>
+</body>
+</html>
