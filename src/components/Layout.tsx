@@ -56,6 +56,12 @@ export function Layout() {
 
   return (
     <>
+      <div className="aurora-bg" aria-hidden="true">
+        <span className="aurora-blob aurora-blob--lime" />
+        <span className="aurora-blob aurora-blob--violet" />
+        <span className="aurora-blob aurora-blob--cyan" />
+        <span className="aurora-blob aurora-blob--amber" />
+      </div>
       <a className="skip-link" href="#main">
         Skip to content
       </a>

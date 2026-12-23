@@ -201,17 +201,32 @@ function Hero() {
 
 function ProofTicker() {
   const items = [...PROOF_POINTS, ...PROOF_POINTS];
+  const stackItems = STACK_GROUPS.flatMap((group) => group.items);
   return (
-    <div className="ticker proof-ticker" aria-hidden="true">
-      <div className="ticker-track">
-        {items.map((item, index) => (
-          <span className="ticker-item" key={`${item}-${index}`}>
-            {item}
-            <span className="ticker-star">✳</span>
-          </span>
-        ))}
+    <>
+      <div className="ticker proof-ticker" aria-hidden="true">
+        <div className="ticker-track">
+          {items.map((item, index) => (
+            <span className="ticker-item" key={`${item}-${index}`}>
+              {item}
+              <span className="ticker-star">✳</span>
+            </span>
+          ))}
+        </div>
       </div>
-    </div>
+      <div className="ticker stack-ticker" aria-hidden="true">
+        <div className="ticker-track">
+          {[...stackItems, ...stackItems].map((item, index) => (
+            <span
+              className={`stack-marquee-item stack-marquee-item--${index % 4}`}
+              key={`${item}-${index}`}
+            >
+              {item}
+            </span>
+          ))}
+        </div>
+      </div>
+    </>
   );
 }
 
@@ -316,7 +331,13 @@ function ProjectCard({ study, flipped }: { study: CaseStudyData; flipped: boolea
 
 function Work() {
   return (
-    <section className="section work" id="work" tabIndex={-1} aria-labelledby="work-title">
+    <section
+      className="section work"
+      id="work"
+      tabIndex={-1}
+      aria-labelledby="work-title"
+      data-scrub
+    >
       <div className="container">
         <header className="section-head reveal">
           <p className="eyebrow">01 / Selected work</p>
@@ -341,7 +362,13 @@ function Work() {
 
 function Lab() {
   return (
-    <section className="section lab" id="lab" tabIndex={-1} aria-labelledby="lab-title">
+    <section
+      className="section lab"
+      id="lab"
+      tabIndex={-1}
+      aria-labelledby="lab-title"
+      data-scrub
+    >
       <div className="container">
         <header className="section-head reveal">
           <p className="eyebrow">02 / Playground</p>
@@ -409,7 +436,11 @@ function NotesTeaser() {
   );
 
   return (
-    <section className="section notes-teaser" aria-labelledby="notes-teaser-title">
+    <section
+      className="section notes-teaser"
+      aria-labelledby="notes-teaser-title"
+      data-scrub
+    >
       <div className="container">
         <div className="section-head section-head--split reveal">
           <div>
@@ -458,7 +489,13 @@ function NotesTeaser() {
 
 function About() {
   return (
-    <section className="section about" id="about" tabIndex={-1} aria-labelledby="about-title">
+    <section
+      className="section about"
+      id="about"
+      tabIndex={-1}
+      aria-labelledby="about-title"
+      data-scrub
+    >
       <div className="container about-grid">
         <div className="about-copy reveal">
           <p className="eyebrow">04 / About &amp; toolkit</p>

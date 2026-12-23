@@ -53,11 +53,27 @@ export function SignalGrid() {
       }
 
       const reach = width < 640 ? 132 : 184;
+      const palette = [
+        [200, 245, 96],
+        [95, 230, 224],
+        [185, 166, 255],
+        [255, 189, 107],
+      ];
 
       for (let row = 0; row < rows; row += 1) {
         const y = padY + row * spacing;
         for (let col = 0; col < cols; col += 1) {
           const x = padX + col * spacing;
+          const palettePos =
+            ((col / Math.max(1, cols - 1)) * 0.6 + (row / Math.max(1, rows - 1)) * 0.4) *
+            (palette.length - 1);
+          const paletteIndex = Math.min(palette.length - 2, Math.floor(palettePos));
+          const paletteMix = palettePos - paletteIndex;
+          const accentA = palette[paletteIndex];
+          const accentB = palette[paletteIndex + 1];
+          const accentR = accentA[0] + (accentB[0] - accentA[0]) * paletteMix;
+          const accentG = accentA[1] + (accentB[1] - accentA[1]) * paletteMix;
+          const accentBl = accentA[2] + (accentB[2] - accentA[2]) * paletteMix;
           let energy = 0;
 
           if (staticMode) {
@@ -88,9 +104,9 @@ export function SignalGrid() {
           const e = Math.min(1, Math.max(0, energy));
           const alpha = 0.105 + e * 0.78;
           const radius = 1.15 + e * 2.05;
-          const red = Math.round(232 + (200 - 232) * e);
-          const green = Math.round(232 + (245 - 232) * e);
-          const blue = Math.round(212 + (96 - 212) * e);
+          const red = Math.round(232 + (accentR - 232) * e);
+          const green = Math.round(232 + (accentG - 232) * e);
+          const blue = Math.round(212 + (accentBl - 212) * e);
 
           ctx.fillStyle = `rgba(${red},${green},${blue},${alpha.toFixed(3)})`;
           ctx.beginPath();
@@ -98,7 +114,7 @@ export function SignalGrid() {
           ctx.fill();
 
           if (e > 0.45) {
-            ctx.strokeStyle = `rgba(200,245,96,${((e - 0.45) * 0.5).toFixed(3)})`;
+            ctx.strokeStyle = `rgba(${Math.round(accentR)},${Math.round(accentG)},${Math.round(accentBl)},${((e - 0.45) * 0.5).toFixed(3)})`;
             ctx.lineWidth = 1;
             ctx.beginPath();
             ctx.arc(x, y, radius + 4.5, 0, Math.PI * 2);
