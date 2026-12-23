@@ -4,25 +4,12 @@ import {
   ArrowDown,
   ArrowRight,
   ArrowUpRight,
-  BrainCircuit,
   Check,
   Copy,
-  Database,
   Download,
   ExternalLink,
-  GraduationCap,
-  Layers,
-  Leaf,
   Mail,
-  MapPin,
-  MousePointer2,
-  ShieldCheck,
-  Smartphone,
-  Sparkles,
-  Timer,
-  Wallet,
 } from 'lucide-react';
-import { CountUp } from '../components/CountUp';
 import {
   CropCareVisual,
   FocusHeroVisual,
@@ -40,14 +27,10 @@ import { CASE_STUDIES, type CaseStudy as CaseStudyData } from '../data/projects'
 import {
   EMAIL,
   GITHUB_URL,
-  HERO_PRODUCTS,
   HOME_NOTES_ORDER,
   LINKEDIN_URL,
-  NOW_ITEMS,
-  PROOF_POINTS,
   RESUME_PDF_URL,
   STACK_GROUPS,
-  STATS,
 } from '../data/site';
 
 const STUDY_VISUALS: Record<CaseStudyData['visual'], ReactNode> = {
@@ -56,26 +39,11 @@ const STUDY_VISUALS: Record<CaseStudyData['visual'], ReactNode> = {
   lenden: <LenDenVisual />,
 };
 
-const PRODUCT_ICONS: Record<(typeof HERO_PRODUCTS)[number]['className'], ReactNode> = {
-  crop: <Leaf size={19} aria-hidden="true" />,
-  focus: <Timer size={19} aria-hidden="true" />,
-  lenden: <Wallet size={19} aria-hidden="true" />,
-};
-
-const STACK_ICONS: Record<string, ReactNode> = {
-  Web: <Layers size={17} aria-hidden="true" />,
-  Mobile: <Smartphone size={17} aria-hidden="true" />,
-  'Backend & data': <Database size={17} aria-hidden="true" />,
-  'AI & cloud': <BrainCircuit size={17} aria-hidden="true" />,
-};
-
 export function Home() {
   return (
     <>
       <Seo path="/" />
       <Hero />
-      <ProofTicker />
-      <NowStrip />
       <Work />
       <Lab />
       <NotesTeaser />
@@ -89,164 +57,75 @@ function Hero() {
   return (
     <section className="hero" id="top" aria-labelledby="hero-title">
       <div className="hero-backdrop" aria-hidden="true">
-        <div className="hero-glow hero-glow--one" />
-        <div className="hero-glow hero-glow--two" />
         <SignalGrid />
       </div>
 
-      <div className="container">
+      <div className="container hero-inner">
+        <div className="hero-meta hero-anim">
+          <span>Portfolio — 2026</span>
+          <span>Delhi, India · 28.61°N, 77.20°E</span>
+        </div>
+
         <div className="hero-grid">
-          <div className="hero-main">
-            <p className="hero-eyebrow reveal">
+          <div className="hero-copy">
+            <p className="hero-eyebrow hero-anim">
               <span className="status-dot" aria-hidden="true" />
-              <span>Open to software engineering internships</span>
-              <span className="eyebrow-divider" aria-hidden="true">
-                /
-              </span>
-              <span className="hero-location">
-                <MapPin size={12} aria-hidden="true" />
-                Delhi, India
-              </span>
+              Open to software engineering internships
             </p>
 
-            <h1 className="hero-title reveal reveal-delay-1" id="hero-title">
+            <h1 className="hero-title hero-anim" id="hero-title">
               I build software
               <br />
-              that actually <em>ships.</em>
+              that holds up
+              <br />
+              <em>outside the demo.</em>
             </h1>
 
-            <p className="hero-sub reveal reveal-delay-2">
+            <p className="hero-sub hero-anim">
               I’m <strong>Aayush Raj</strong> — a full-stack developer and CSE (AI &amp; ML)
-              student turning ideas into production web platforms and offline-first Android
-              apps.
+              student in Delhi. I design and build web platforms and Android apps end to end,
+              then ship them.
             </p>
 
-            <div className="hero-actions reveal reveal-delay-3">
+            <div className="hero-actions hero-anim">
               <Link className="btn btn-primary" to="/#work">
-                Explore my work
+                Explore selected work
                 <ArrowDown size={16} aria-hidden="true" />
               </Link>
-              <a className="btn btn-ghost" href={RESUME_PDF_URL} download="Aayush-Raj-Resume.pdf">
-                <Download size={16} aria-hidden="true" />
-                Download résumé
-              </a>
-              <span className="hero-note">
-                1-page PDF · ATS-friendly · <Link to="/resume">view online</Link>
-              </span>
-              <span className="hero-hint" aria-hidden="true">
-                <MousePointer2 size={12} />
-                Move your cursor — the grid reacts. Click it.
-              </span>
+              <Link className="btn btn-quiet" to="/resume">
+                Résumé
+                <ArrowUpRight size={15} aria-hidden="true" />
+              </Link>
             </div>
           </div>
 
-          <div className="hero-panel-wrap reveal reveal-delay-2">
-            <TiltCard className="hero-panel" maxTilt={2.2}>
-              <div className="panel-head">
-                <span>Shipped &amp; live</span>
-                <span className="panel-count">03</span>
-              </div>
-
-              <div className="live-rows">
-                {HERO_PRODUCTS.map((product) => (
-                  <a
-                    className="live-row"
-                    href={product.href}
-                    key={product.name}
-                    target="_blank"
-                    rel="noreferrer"
-                  >
-                    <span
-                      className={`live-icon live-icon--${product.className}`}
-                      aria-hidden="true"
-                    >
-                      {PRODUCT_ICONS[product.className]}
-                    </span>
-                    <span className="live-copy">
-                      <strong>{product.name}</strong>
-                      <small>{product.note}</small>
-                    </span>
-                    <span className={`live-tag live-tag--${product.className}`}>
-                      {product.tag}
-                    </span>
-                    <ArrowUpRight className="live-arrow" size={17} aria-hidden="true" />
-                  </a>
-                ))}
-              </div>
-
-              <div className="panel-foot">
-                <ShieldCheck size={14} aria-hidden="true" />
-                <span>Every link points to the real, working product.</span>
-              </div>
+          <div className="hero-panel-wrap hero-anim">
+            <div className="hero-panel-note" aria-hidden="true">
+              <span>Featured build</span>
+              <span>01 / 03</span>
+            </div>
+            <TiltCard className="hero-panel" maxTilt={1.8}>
+              <CropCareVisual />
             </TiltCard>
           </div>
         </div>
 
-        <dl className="stats-strip reveal reveal-delay-3" aria-label="Portfolio in numbers">
-          {STATS.map((stat) => (
-            <div className="stat" key={stat.label}>
-              <dt className="stat-label">{stat.label}</dt>
-              <dd className="stat-value">
-                <CountUp value={stat.value} pad={stat.pad} />
-                {stat.suffix}
-              </dd>
-              <dd className="stat-note">{stat.note}</dd>
-            </div>
-          ))}
-        </dl>
-      </div>
-    </section>
-  );
-}
-
-function ProofTicker() {
-  const items = [...PROOF_POINTS, ...PROOF_POINTS];
-  const stackItems = STACK_GROUPS.flatMap((group) => group.items);
-  return (
-    <>
-      <div className="ticker proof-ticker" aria-hidden="true">
-        <div className="ticker-track">
-          {items.map((item, index) => (
-            <span className="ticker-item" key={`${item}-${index}`}>
-              {item}
-              <span className="ticker-star">✳</span>
-            </span>
-          ))}
-        </div>
-      </div>
-      <div className="ticker stack-ticker" aria-hidden="true">
-        <div className="ticker-track">
-          {[...stackItems, ...stackItems].map((item, index) => (
-            <span
-              className={`stack-marquee-item stack-marquee-item--${index % 4}`}
-              key={`${item}-${index}`}
+        <nav className="hero-index" aria-label="Selected projects">
+          {CASE_STUDIES.map((study) => (
+            <Link
+              className="hero-index-item hero-anim"
+              to={`/work/${study.slug}`}
+              key={study.slug}
             >
-              {item}
-            </span>
+              <span className="hero-index-top">
+                <span className="hero-index-num">{study.index}</span>
+                <ArrowUpRight size={16} aria-hidden="true" />
+              </span>
+              <span className="hero-index-title">{study.title}</span>
+              <span className="hero-index-meta">{study.meta}</span>
+            </Link>
           ))}
-        </div>
-      </div>
-    </>
-  );
-}
-
-function NowStrip() {
-  return (
-    <section className="now-section" aria-label="Right now">
-      <div className="container">
-        <div className="now-strip reveal">
-          <div className="now-head">
-            <span className="status-dot" aria-hidden="true" />
-            <span>Now</span>
-          </div>
-          {NOW_ITEMS.map((item) => (
-            <div className="now-item" key={item.label}>
-              <span className="now-label">{item.label}</span>
-              <strong>{item.value}</strong>
-              <p>{item.note}</p>
-            </div>
-          ))}
-        </div>
+        </nav>
       </div>
     </section>
   );
@@ -264,9 +143,8 @@ function ProjectCard({ study, flipped }: { study: CaseStudyData; flipped: boolea
       <div className="project-copy">
         <p className="project-meta">
           <span className="project-index">{study.index}</span>
-          <span className="project-rule" aria-hidden="true" />
+          <span className="project-meta-line" aria-hidden="true" />
           <span>{study.meta}</span>
-          <span className="project-role">· {study.role}</span>
         </p>
 
         <h3 className="project-title" id={`project-title-${study.slug}`}>
@@ -275,7 +153,18 @@ function ProjectCard({ study, flipped }: { study: CaseStudyData; flipped: boolea
         <p className="project-tagline">{study.tagline}</p>
         <p className="project-desc">{study.cardSummary}</p>
 
-        <dl className="card-facts">
+        <div className="project-brief">
+          <div className="project-brief-row">
+            <span className="brief-label">Problem</span>
+            <p>{study.cardProblem}</p>
+          </div>
+          <div className="project-brief-row">
+            <span className="brief-label">Built</span>
+            <p>{study.cardBuilt}</p>
+          </div>
+        </div>
+
+        <dl className="card-facts" aria-label={`${study.title} at a glance`}>
           {study.cardFacts.map((fact) => (
             <div className="card-fact" key={fact.label}>
               <dt>{fact.label}</dt>
@@ -284,11 +173,10 @@ function ProjectCard({ study, flipped }: { study: CaseStudyData; flipped: boolea
           ))}
         </dl>
 
-        <ul className="project-stack" aria-label={`${study.title} tech stack`}>
-          {study.stack.map((item) => (
-            <li key={item}>{item}</li>
-          ))}
-        </ul>
+        <p className="project-stack">
+          <span>Stack</span>
+          {study.stack.join(' · ')}
+        </p>
 
         <div className="project-links">
           <Link className="project-link project-link--primary" to={`/work/${study.slug}`}>
@@ -296,19 +184,14 @@ function ProjectCard({ study, flipped }: { study: CaseStudyData; flipped: boolea
             <ArrowRight size={15} aria-hidden="true" />
           </Link>
           {productLink && (
-            <a
-              className="project-link"
-              href={productLink.href}
-              target="_blank"
-              rel="noreferrer"
-            >
+            <a className="project-link" href={productLink.href} target="_blank" rel="noreferrer">
               {productLink.kind === 'apk' ? (
-                <Download size={15} aria-hidden="true" />
+                <Download size={14} aria-hidden="true" />
               ) : (
                 <ExternalLink size={14} aria-hidden="true" />
               )}
-              {productLink.label}
-              <ArrowUpRight size={14} aria-hidden="true" />
+              {productLink.kind === 'live' ? 'Visit live site' : 'Download APK'}
+              <ArrowUpRight size={13} aria-hidden="true" />
             </a>
           )}
           {sourceLink && (
@@ -321,7 +204,7 @@ function ProjectCard({ study, flipped }: { study: CaseStudyData; flipped: boolea
       </div>
 
       <div className="project-visual">
-        <TiltCard className="tilt--visual" maxTilt={2.4}>
+        <TiltCard className="project-plate" maxTilt={1.5}>
           {STUDY_VISUALS[study.visual]}
         </TiltCard>
       </div>
@@ -331,22 +214,16 @@ function ProjectCard({ study, flipped }: { study: CaseStudyData; flipped: boolea
 
 function Work() {
   return (
-    <section
-      className="section work"
-      id="work"
-      tabIndex={-1}
-      aria-labelledby="work-title"
-      data-scrub
-    >
+    <section className="section work" id="work" tabIndex={-1} aria-labelledby="work-title">
       <div className="container">
         <header className="section-head reveal">
-          <p className="eyebrow">01 / Selected work</p>
+          <p className="eyebrow">01 — Selected work</p>
           <h2 className="section-title" id="work-title">
-            Three products, <em>zero demos.</em>
+            Three products, <em>built to be used.</em>
           </h2>
           <p className="section-lede">
-            Every project below is live, installable, or both — designed, built and shipped end
-            to end. The short version is here; the full story lives in each case study.
+            Not concepts or demos. Every project below is live, installable, or both — designed,
+            engineered, tested and shipped end to end.
           </p>
         </header>
 
@@ -362,27 +239,22 @@ function Work() {
 
 function Lab() {
   return (
-    <section
-      className="section lab"
-      id="lab"
-      tabIndex={-1}
-      aria-labelledby="lab-title"
-      data-scrub
-    >
+    <section className="section lab" id="lab" tabIndex={-1} aria-labelledby="lab-title">
       <div className="container">
-        <header className="section-head reveal">
-          <p className="eyebrow">02 / Playground</p>
-          <h2 className="section-title" id="lab-title">
-            Don’t take my word for it. <em>Try the logic.</em>
-          </h2>
+        <header className="section-head section-head--split reveal">
+          <div>
+            <p className="eyebrow">02 — Playground</p>
+            <h2 className="section-title" id="lab-title">
+              Don’t take my word for it. <em>Try the logic.</em>
+            </h2>
+          </div>
           <p className="section-lede">
-            Two of the trickiest parts of my apps, running right here in your browser. Both are
-            ports of the logic that ships in the products — no network calls, no tracking,
-            nothing stored.
+            Two of the trickiest pieces of my apps, ported to run right here in your browser.
+            No network calls, no tracking, nothing stored.
           </p>
         </header>
 
-        <div className="lab-grid">
+        <div className="lab-list">
           <article className="lab-card reveal" aria-labelledby="lab-upi-title">
             <header className="lab-head">
               <p className="lab-tag">
@@ -391,11 +263,13 @@ function Lab() {
               <h3 id="lab-upi-title">UPI receipt parser</h3>
               <p>
                 Paste an Indian UPI receipt. Deterministic regexes pull out the amount,
-                direction, counterparty, reference and date — and flag whatever they can’t
-                read reliably.
+                direction, counterparty, reference and date — and flag whatever they can’t read
+                reliably.
               </p>
             </header>
-            <UpiParserDemo />
+            <div className="lab-demo">
+              <UpiParserDemo />
+            </div>
             <footer className="lab-foot">
               <Link to="/work/len-den">
                 Len-Den case study <ArrowRight size={14} aria-hidden="true" />
@@ -417,10 +291,15 @@ function Lab() {
                 and watch the 25 / 50 / 75 thresholds turn into levels 1–4.
               </p>
             </header>
-            <TargetScaleDemo />
+            <div className="lab-demo">
+              <TargetScaleDemo />
+            </div>
             <footer className="lab-foot">
               <Link to="/work/focushero">
                 FocusHero case study <ArrowRight size={14} aria-hidden="true" />
+              </Link>
+              <Link to="/notes/what-it-actually-takes-to-ship-a-signed-apk">
+                Shipping a signed APK <ArrowRight size={14} aria-hidden="true" />
               </Link>
             </footer>
           </article>
@@ -436,52 +315,44 @@ function NotesTeaser() {
   );
 
   return (
-    <section
-      className="section notes-teaser"
-      aria-labelledby="notes-teaser-title"
-      data-scrub
-    >
+    <section className="section notes-teaser" aria-labelledby="notes-teaser-title">
       <div className="container">
-        <div className="section-head section-head--split reveal">
+        <header className="section-head section-head--split reveal">
           <div>
-            <p className="eyebrow">03 / Notes</p>
+            <p className="eyebrow">03 — Notes</p>
             <h2 className="section-title" id="notes-teaser-title">
               Notes from <em>the build.</em>
             </h2>
+          </div>
+          <div className="section-head-aside">
             <p className="section-lede">
               Short, technical write-ups pulled from real decisions in the code — not think
               pieces.
             </p>
+            <Link className="text-link" to="/notes">
+              All notes <ArrowRight size={15} aria-hidden="true" />
+            </Link>
           </div>
-          <Link className="text-link" to="/notes">
-            All notes <ArrowRight size={15} aria-hidden="true" />
-          </Link>
-        </div>
+        </header>
 
-        <div className="notes-grid reveal">
+        <ol className="note-list reveal">
           {notes.map((note) => (
-            <TiltCard
-              key={note.slug}
-              maxTilt={2}
-              className={`note-card-wrap note-card--${note.accent}`}
-            >
-              <Link className="note-card" to={`/notes/${note.slug}`}>
-                <div className="note-top">
-                  <span className="note-index">{note.index}</span>
-                  <span className="note-topic">{note.topic}</span>
-                </div>
-                <h3>{note.title}</h3>
-                <p>{note.summary}</p>
-                <span className="note-foot">
-                  <span>{noteReadingMinutes(note)} min read</span>
-                  <span className="note-more">
-                    Read note <ArrowRight size={14} aria-hidden="true" />
-                  </span>
+            <li key={note.slug}>
+              <Link className="note-row" to={`/notes/${note.slug}`}>
+                <span className="note-row-index">{note.index}</span>
+                <span className="note-row-main">
+                  <span className="note-row-topic">{note.topic}</span>
+                  <span className="note-row-title">{note.title}</span>
+                  <span className="note-row-summary">{note.summary}</span>
+                </span>
+                <span className="note-row-meta">
+                  {noteReadingMinutes(note)} min read
+                  <ArrowUpRight size={16} aria-hidden="true" />
                 </span>
               </Link>
-            </TiltCard>
+            </li>
           ))}
-        </div>
+        </ol>
       </div>
     </section>
   );
@@ -489,107 +360,109 @@ function NotesTeaser() {
 
 function About() {
   return (
-    <section
-      className="section about"
-      id="about"
-      tabIndex={-1}
-      aria-labelledby="about-title"
-      data-scrub
-    >
-      <div className="container about-grid">
-        <div className="about-copy reveal">
-          <p className="eyebrow">04 / About &amp; toolkit</p>
+    <section className="section about" id="about" tabIndex={-1} aria-labelledby="about-title">
+      <div className="container">
+        <header className="section-head reveal">
+          <p className="eyebrow">04 — About</p>
           <h2 className="section-title" id="about-title">
-            Student by day.
-            <br />
-            <em>Shipper by default.</em>
+            Student by day. <em>Shipper by default.</em>
           </h2>
+        </header>
 
-          <p className="about-lead">
-            I’m Aayush, a Computer Science (AI &amp; ML) student at Newton School of Technology,
-            based in Delhi, India. I like software that feels finished: clear interfaces,
-            sensible data models, tests around the tricky parts, and a link anyone can open.
-          </p>
-          <p className="about-body">
-            Across web and Android, I’ve built with Next.js, React Native, PostgreSQL and
-            Gemini — and shipped signed APKs through Capacitor and EAS. Right now I’m looking
-            for an internship where I can own real features and learn from people who sweat the
-            details.
-          </p>
-
-          <div className="edu-card">
-            <span className="edu-icon" aria-hidden="true">
-              <GraduationCap size={21} />
-            </span>
-            <div className="edu-copy">
-              <span className="edu-label">Education</span>
-              <strong>Newton School of Technology</strong>
-              <span>B.Tech — Computer Science &amp; Engineering (AI &amp; ML)</span>
-            </div>
-          </div>
-
-          <ol className="principles" aria-label="How I build">
-            <li>
-              <span className="principle-num">01</span>
-              <div>
-                <strong>Ship the whole thing.</strong>
-                <p>UI, data, tests, CI/CD, deploy and APK — not just a demo.</p>
-              </div>
-            </li>
-            <li>
-              <span className="principle-num">02</span>
-              <div>
-                <strong>Make it work offline.</strong>
-                <p>Local-first where privacy matters — SQLite, backups, no accounts.</p>
-              </div>
-            </li>
-            <li>
-              <span className="principle-num">03</span>
-              <div>
-                <strong>Keep the details honest.</strong>
-                <p>Integer paise, deterministic parsers and tests around the edges.</p>
-              </div>
-            </li>
-          </ol>
-        </div>
-
-        <div className="stack-panel reveal" id="stack" role="region" aria-label="Technical toolkit">
-          <div className="stack-head">
-            <span className="eyebrow">Toolkit</span>
-            <span className="stack-head-note">What I build with</span>
-          </div>
-
-          <div className="lang-card">
-            <span className="lang-label">Languages</span>
-            <p>TypeScript · JavaScript · Python · C++ · SQL · HTML/CSS</p>
-          </div>
-
-          <div className="stack-grid">
-            {STACK_GROUPS.map((group) => (
-              <div className="stack-card" key={group.title}>
-                <div className="stack-card-head">
-                  <span className="stack-icon" aria-hidden="true">
-                    {STACK_ICONS[group.title]}
-                  </span>
-                  <h3>{group.title}</h3>
-                </div>
-                <ul className="stack-tags">
-                  {group.items.map((item) => (
-                    <li key={item}>{item}</li>
-                  ))}
-                </ul>
-              </div>
-            ))}
-          </div>
-
-          <div className="stack-foot">
-            <span className="stack-foot-icon" aria-hidden="true">
-              <Sparkles size={14} />
-            </span>
-            <p>
-              Also fluent in Git/GitHub, REST APIs, accessibility basics and AI-assisted
-              development workflows.
+        <div className="about-grid">
+          <div className="about-copy reveal">
+            <p className="about-lead">
+              I’m Aayush — a Computer Science (AI &amp; ML) student at Newton School of
+              Technology in Delhi. I like software that feels finished: clear interfaces,
+              sensible data models, tests around the tricky parts, and a link anyone can open.
             </p>
+            <p className="about-body">
+              Across web and Android, I’ve built with Next.js, React Native, PostgreSQL and
+              Gemini, and shipped signed APKs through Capacitor and EAS Build. I care about the
+              unglamorous parts — error states, print styles, migrations, backups — because
+              that’s where products earn trust.
+            </p>
+
+            <div className="about-now">
+              <span className="mini-label">Currently</span>
+              <p>
+                Going deeper into backend architecture and applied AI — and looking for an
+                internship where I can own real features and learn from people who sweat the
+                details.
+              </p>
+            </div>
+
+            <dl className="about-edu">
+              <div>
+                <dt className="mini-label">Education</dt>
+                <dd>
+                  <strong>Newton School of Technology</strong>
+                  <span>B.Tech — Computer Science &amp; Engineering (AI &amp; ML)</span>
+                </dd>
+              </div>
+              <div>
+                <dt className="mini-label">Location</dt>
+                <dd>
+                  <strong>Delhi, India</strong>
+                  <span>Open to remote and on-site internships</span>
+                </dd>
+              </div>
+            </dl>
+
+            <Link className="text-link" to="/resume">
+              View résumé <ArrowRight size={15} aria-hidden="true" />
+            </Link>
+          </div>
+
+          <div className="about-side reveal">
+            <div className="side-block">
+              <h3 className="side-title">How I work</h3>
+              <ol className="principles">
+                <li>
+                  <span className="principle-num">01</span>
+                  <div>
+                    <strong>Ship the whole thing.</strong>
+                    <p>UI, data, tests, CI/CD, deploy and APK — not just a demo.</p>
+                  </div>
+                </li>
+                <li>
+                  <span className="principle-num">02</span>
+                  <div>
+                    <strong>Make it work offline.</strong>
+                    <p>Local-first where privacy matters — SQLite, backups, no accounts.</p>
+                  </div>
+                </li>
+                <li>
+                  <span className="principle-num">03</span>
+                  <div>
+                    <strong>Keep the details honest.</strong>
+                    <p>Integer paise, deterministic parsers and tests around the edges.</p>
+                  </div>
+                </li>
+              </ol>
+            </div>
+
+            <div className="side-block">
+              <h3 className="side-title">Toolkit</h3>
+              <dl className="toolkit">
+                {STACK_GROUPS.map((group) => (
+                  <div className="toolkit-row" key={group.title}>
+                    <dt>{group.title}</dt>
+                    <dd>{group.items.join(' · ')}</dd>
+                  </div>
+                ))}
+                <div className="toolkit-row">
+                  <dt>Languages</dt>
+                  <dd>TypeScript · JavaScript · Python · C++ · SQL · HTML/CSS</dd>
+                </div>
+                <div className="toolkit-row">
+                  <dt>Also</dt>
+                  <dd>
+                    Git/GitHub · REST APIs · accessibility basics · AI-assisted workflows
+                  </dd>
+                </div>
+              </dl>
+            </div>
           </div>
         </div>
       </div>
@@ -628,37 +501,49 @@ function Contact() {
   };
 
   return (
-    <section className="section contact" id="contact" tabIndex={-1} aria-labelledby="contact-title">
+    <section
+      className="section contact"
+      id="contact"
+      tabIndex={-1}
+      aria-labelledby="contact-title"
+    >
       <div className="container">
         <div className="contact-panel reveal">
           <div className="contact-copy">
-            <p className="eyebrow eyebrow--ink">05 / Contact</p>
+            <p className="eyebrow eyebrow--paper">05 — Contact</p>
             <h2 id="contact-title">
-              Have a problem
-              <br />
-              worth building?
-              <br />
-              <em>Let’s ship it.</em>
+              Have a problem worth building? <em>Let’s ship it.</em>
             </h2>
             <p>
               I’m open to software engineering internships, freelance builds and interesting
-              collaborations. The fastest way to reach me is email.
+              collaborations. Email is the fastest way to reach me.
             </p>
           </div>
 
           <div className="contact-actions">
-            <a className="btn btn-ink" href={`mailto:${EMAIL}`}>
-              <Mail size={17} aria-hidden="true" />
-              {EMAIL}
+            <a className="contact-email" href={`mailto:${EMAIL}`}>
+              <Mail size={18} aria-hidden="true" />
+              <span>{EMAIL}</span>
             </a>
-            <button className="btn btn-outline-ink" type="button" onClick={copyEmail}>
-              {copied ? (
-                <Check size={16} aria-hidden="true" />
-              ) : (
-                <Copy size={16} aria-hidden="true" />
-              )}
-              {copied ? 'Email copied' : 'Copy email'}
-            </button>
+
+            <div className="contact-buttons">
+              <button className="btn btn-ink" type="button" onClick={copyEmail}>
+                {copied ? (
+                  <Check size={16} aria-hidden="true" />
+                ) : (
+                  <Copy size={16} aria-hidden="true" />
+                )}
+                {copied ? 'Email copied' : 'Copy email'}
+              </button>
+              <a
+                className="btn btn-outline-ink"
+                href={RESUME_PDF_URL}
+                download="Aayush-Raj-Resume.pdf"
+              >
+                <Download size={16} aria-hidden="true" />
+                Download résumé
+              </a>
+            </div>
 
             <div className="contact-socials" role="group" aria-label="Profiles">
               <a href={GITHUB_URL} target="_blank" rel="noreferrer">
@@ -671,15 +556,15 @@ function Contact() {
                 LinkedIn
                 <ArrowUpRight size={14} aria-hidden="true" />
               </a>
-              <a href={RESUME_PDF_URL} download="Aayush-Raj-Resume.pdf">
-                <Download size={15} aria-hidden="true" />
-                Résumé
-              </a>
+              <Link to="/resume">
+                Online résumé
+                <ArrowRight size={14} aria-hidden="true" />
+              </Link>
             </div>
 
             <p className="contact-meta">
               <span className="status-dot status-dot--ink" aria-hidden="true" />
-              Based in Delhi, India · Open to internships
+              Delhi, India · Open to internships
             </p>
           </div>
         </div>

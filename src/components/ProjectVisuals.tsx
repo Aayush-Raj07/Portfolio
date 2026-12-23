@@ -1,5 +1,3 @@
-import { Check, Download, Languages, Lock, ShieldCheck, Sparkles } from 'lucide-react';
-
 export function GithubIcon({ size = 18 }: { size?: number }) {
   return (
     <svg width={size} height={size} viewBox="0 0 24 24" fill="none" aria-hidden="true">
@@ -22,250 +20,221 @@ export function LinkedinIcon({ size = 18 }: { size?: number }) {
   );
 }
 
+/**
+ * CropCareAI — real desktop and mobile captures mounted on a warm paper mat.
+ * The surrounding text is intentionally decorative (the wrapper has role="img").
+ */
 export function CropCareVisual() {
   return (
     <div
-      className="stage stage--cropcare"
+      className="plate plate--cropcare"
       role="img"
-      aria-label="CropCareAI analyze page shown in a desktop browser and a phone"
+      aria-label="CropCareAI analyze page shown on desktop and mobile: upload a plant photo for an AI diagnosis"
     >
-      <div className="stage-grid" aria-hidden="true" />
-      <div className="stage-orb stage-orb--one" aria-hidden="true" />
-      <div className="stage-orb stage-orb--two" aria-hidden="true" />
-
-      <div className="browser browser--cropcare" aria-hidden="true">
-        <div className="browser-bar">
-          <div className="browser-dots">
-            <i />
-            <i />
-            <i />
+      <span className="plate-numeral" aria-hidden="true">
+        01
+      </span>
+      <div className="plate-drift" data-drift aria-hidden="true">
+        <div className="plate-window">
+          <div className="plate-window-bar">
+            <span className="plate-dots">
+              <i />
+              <i />
+              <i />
+            </span>
+            <span className="plate-url">cropcare-ai-topaz.vercel.app</span>
+            <span className="plate-live">
+              <i />
+              Live
+            </span>
           </div>
-          <div className="browser-url">
-            <Lock size={10} />
-            <span>cropcare-ai-topaz.vercel.app</span>
+          <div className="plate-window-screen">
+            <img
+              src="/projects/cropcare-desktop.webp"
+              alt=""
+              loading="lazy"
+              width={1800}
+              height={1238}
+            />
           </div>
-          <span className="browser-live">
-            <i />
-            live
-          </span>
         </div>
-        <div className="browser-screen">
+        <div className="plate-phone">
           <img
-            src="/projects/cropcare-desktop.webp"
-            alt="CropCareAI analyze page: Diagnose Your Plant with a photo upload form"
+            src="/projects/cropcare-mobile.webp"
+            alt=""
             loading="lazy"
+            width={780}
+            height={1688}
           />
         </div>
       </div>
-
-      <div className="phone phone--cropcare" aria-hidden="true">
-        <span className="phone-island" />
-        <img
-          src="/projects/cropcare-mobile.webp"
-          alt="CropCareAI mobile analyze page with plant photo upload"
-          loading="lazy"
-        />
-      </div>
-
-      <div className="float-chip float-chip--cropcare" aria-hidden="true">
-        <span className="chip-symbol">
-          <Languages size={15} />
-        </span>
-        <span>
-          <strong>7 languages</strong>
-          <small>English + 6 Indian</small>
-        </span>
-      </div>
-
-      <div className="float-pill float-pill--cropcare" aria-hidden="true">
-        <Sparkles size={13} />
-        <span>Gemini Vision</span>
-      </div>
+      <p className="plate-caption" aria-hidden="true">
+        <span>Fig. 01</span>
+        <span>One photo → structured diagnosis</span>
+      </p>
     </div>
   );
 }
 
+/**
+ * FocusHero — real dashboard captures (desktop + mobile) on a deep olive mat.
+ */
 export function FocusHeroVisual() {
   return (
     <div
-      className="stage stage--focushero"
+      className="plate plate--focushero"
       role="img"
-      aria-label="FocusHero dashboard with Coding, Reading and Running heatmaps on desktop and phone"
+      aria-label="FocusHero dashboard with yearly heatmaps for Coding, Reading and Running, shown on desktop and mobile"
     >
-      <div className="stage-grid stage-grid--dark" aria-hidden="true" />
-      <div className="stage-orb stage-orb--focus-a" aria-hidden="true" />
-      <div className="stage-orb stage-orb--focus-b" aria-hidden="true" />
-
-      <div className="browser browser--focushero" aria-hidden="true">
-        <div className="browser-bar browser-bar--dark">
-          <div className="browser-dots">
-            <i />
-            <i />
-            <i />
+      <span className="plate-numeral" aria-hidden="true">
+        02
+      </span>
+      <div className="plate-drift" data-drift aria-hidden="true">
+        <div className="plate-window">
+          <div className="plate-window-bar">
+            <span className="plate-dots">
+              <i />
+              <i />
+              <i />
+            </span>
+            <span className="plate-url">focushero-omega.vercel.app</span>
+            <span className="plate-live">
+              <i />
+              Live
+            </span>
           </div>
-          <div className="browser-url">
-            <Lock size={10} />
-            <span>focushero-omega.vercel.app</span>
+          <div className="plate-window-screen">
+            <img
+              src="/projects/focushero-desktop.webp"
+              alt=""
+              loading="lazy"
+              width={2160}
+              height={1530}
+            />
           </div>
-          <span className="browser-live">
-            <i />
-            live
-          </span>
         </div>
-        <div className="browser-screen">
+        <div className="plate-phone plate-phone--left">
           <img
-            src="/projects/focushero-desktop.webp"
-            alt="FocusHero dashboard with yearly heatmaps for Coding, Reading and Running"
+            src="/projects/focushero-mobile.webp"
+            alt=""
             loading="lazy"
+            width={780}
+            height={1688}
           />
         </div>
       </div>
-
-      <div className="phone phone--focushero" aria-hidden="true">
-        <span className="phone-island" />
-        <img
-          src="/projects/focushero-mobile.webp"
-          alt="FocusHero mobile dashboard"
-          loading="lazy"
-        />
-      </div>
-
-      <div className="float-chip float-chip--focushero" aria-hidden="true">
-        <span className="chip-symbol chip-symbol--mint">
-          <Check size={15} strokeWidth={2.6} />
-        </span>
-        <span>
-          <strong>54 tests passing</strong>
-          <small>6 Vitest suites</small>
-        </span>
-      </div>
-
-      <div className="float-pill float-pill--focushero" aria-hidden="true">
-        <ShieldCheck size={13} />
-        <span>Local-first · PWA + APK</span>
-      </div>
+      <p className="plate-caption" aria-hidden="true">
+        <span>Fig. 02</span>
+        <span>A year of focus, one square at a time</span>
+      </p>
     </div>
   );
 }
 
+const LEDGER_ROWS = [
+  { initial: 'R', name: 'Rohan', meta: 'Lent · today', amount: '+₹1,200', tone: 'plus' },
+  { initial: 'P', name: 'Priya', meta: 'Repayment · yesterday', amount: '−₹500', tone: 'minus' },
+  { initial: 'T', name: 'Trip crew', meta: 'Group split · 4 people', amount: '+₹750', tone: 'plus' },
+] as const;
+
+/**
+ * Len-Den has no store listing screenshots yet, so this is an illustrative UI
+ * preview built in HTML/CSS from the verified product details — labelled as
+ * illustrative in both the caption and the accessible label.
+ */
 export function LenDenVisual() {
   return (
     <div
-      className="stage stage--lenden"
+      className="plate plate--lenden"
       role="img"
-      aria-label="Illustrative preview of the Len-Den Android app showing a private ledger, balance, friends and UPI receipt features"
+      aria-label="Illustrative preview of the Len-Den Android app: a private on-device ledger showing balances, recent activity, groups and UPI receipt import"
     >
-      <div className="stage-grid stage-grid--dark" aria-hidden="true" />
-      <div className="stage-orb stage-orb--lenden-a" aria-hidden="true" />
-      <div className="stage-orb stage-orb--lenden-b" aria-hidden="true" />
-
-      <div className="lenden-phone" aria-hidden="true">
-        <div className="lenden-status">
-          <span>9:41</span>
-          <span className="lenden-status-icons">
-            <i />
-            <i />
-            <i />
-          </span>
-        </div>
-
-        <div className="lenden-head">
-          <span className="lenden-logo-tile">
-            <img src="/projects/lenden-logo.webp" alt="" loading="lazy" />
-          </span>
-          <span className="lenden-brand">
-            <strong>Len-Den</strong>
-            <small>private ledger</small>
-          </span>
-          <span className="lenden-lock">
-            <Lock size={10} />
-            on-device
-          </span>
-        </div>
-
-        <div className="lenden-balance">
-          <span className="lenden-balance-label">Overall balance</span>
-          <div className="lenden-balance-amount">
-            You&apos;re owed <strong>₹2,450</strong>
+      <span className="plate-numeral" aria-hidden="true">
+        03
+      </span>
+      <div className="plate-drift lenden-scene" data-drift aria-hidden="true">
+        <div className="lenden-side">
+          <div className="lenden-mark">
+            <img src="/projects/lenden-logo.webp" alt="" width={72} height={72} loading="lazy" />
+            <div>
+              <p className="lenden-word">Len-Den</p>
+              <p className="lenden-tag">Private money ledger</p>
+            </div>
           </div>
-          <div className="lenden-balance-bar">
-            <span />
-          </div>
-          <div className="lenden-balance-foot">
-            <span>Across 4 friends</span>
-            <span>No cloud sync</span>
-          </div>
+          <ul className="lenden-points">
+            <li>Loans, repayments &amp; group splits</li>
+            <li>Whole paise, exact to the last rupee</li>
+            <li>On-device SQLite · zero accounts</li>
+          </ul>
+          <p className="lenden-spec">v1.2.0 · Signed APK</p>
         </div>
 
-        <div className="lenden-actions">
-          <span className="lenden-action lenden-action--primary">+ Add entry</span>
-          <span className="lenden-action">UPI receipt</span>
-        </div>
-
-        <div className="lenden-section-label">
-          <span>Recent activity</span>
-          <span>This week</span>
-        </div>
-
-        <div className="lenden-list">
-          <div className="lenden-row">
-            <span className="lenden-avatar lenden-avatar--one">R</span>
-            <span className="lenden-row-copy">
-              <strong>Rohan</strong>
-              <small>Lent · today</small>
+        <div className="lenden-device">
+          <div className="ld-status">
+            <span>9:41</span>
+            <span className="ld-status-icons">
+              <i />
+              <i />
+              <i />
             </span>
-            <em className="lenden-plus">+₹1,200</em>
           </div>
-          <div className="lenden-row">
-            <span className="lenden-avatar lenden-avatar--two">P</span>
-            <span className="lenden-row-copy">
-              <strong>Priya</strong>
-              <small>Repayment · yesterday</small>
+          <div className="ld-appbar">
+            <span className="ld-appmark">
+              <img src="/projects/lenden-logo.webp" alt="" width={26} height={26} loading="lazy" />
             </span>
-            <em className="lenden-minus">−₹500</em>
+            <span className="ld-appname">
+              <strong>Len-Den</strong>
+              <small>private ledger</small>
+            </span>
+            <span className="ld-lock">on-device</span>
           </div>
-          <div className="lenden-row">
-            <span className="lenden-avatar lenden-avatar--three">T</span>
-            <span className="lenden-row-copy">
-              <strong>Trip crew</strong>
-              <small>Group split · 4 people</small>
-            </span>
-            <em className="lenden-plus">+₹750</em>
+          <div className="ld-balance">
+            <span className="ld-balance-label">Overall balance</span>
+            <p className="ld-balance-line">
+              You’re owed <strong>₹2,450</strong>
+            </p>
+            <div className="ld-bar">
+              <span />
+            </div>
+            <div className="ld-balance-foot">
+              <span>Across 4 friends</span>
+              <span>No cloud sync</span>
+            </div>
+          </div>
+          <div className="ld-actions">
+            <span className="ld-action ld-action--primary">+ Add entry</span>
+            <span className="ld-action">UPI receipt</span>
+          </div>
+          <div className="ld-section">
+            <span>Recent activity</span>
+            <span>This week</span>
+          </div>
+          <ul className="ld-list">
+            {LEDGER_ROWS.map((row) => (
+              <li key={row.name}>
+                <span className="ld-avatar">{row.initial}</span>
+                <span className="ld-row-copy">
+                  <strong>{row.name}</strong>
+                  <small>{row.meta}</small>
+                </span>
+                <em className={row.tone === 'plus' ? 'ld-plus' : 'ld-minus'}>
+                  {row.amount}
+                </em>
+              </li>
+            ))}
+          </ul>
+          <div className="ld-tabs">
+            <span className="ld-tab is-active">Home</span>
+            <span className="ld-tab">Friends</span>
+            <span className="ld-tab">History</span>
+            <span className="ld-tab">Settings</span>
           </div>
         </div>
-
-        <div className="lenden-tabs">
-          <span className="lenden-tab lenden-tab--active">Home</span>
-          <span className="lenden-tab">Friends</span>
-          <span className="lenden-tab">History</span>
-          <span className="lenden-tab">Settings</span>
-        </div>
       </div>
-
-      <div className="float-chip float-chip--lenden float-chip--lenden-top" aria-hidden="true">
-        <span className="chip-symbol chip-symbol--teal">
-          <Check size={15} strokeWidth={2.6} />
-        </span>
-        <span>
-          <strong>UPI receipt parsed</strong>
-          <small>Amount · Ref · Date</small>
-        </span>
-      </div>
-
-      <div className="float-chip float-chip--lenden float-chip--lenden-bottom" aria-hidden="true">
-        <span className="chip-symbol chip-symbol--amber">
-          <Download size={15} />
-        </span>
-        <span>
-          <strong>Signed APK · v1.2.0</strong>
-          <small>112 MB · universal</small>
-        </span>
-      </div>
-
-      <div className="float-pill float-pill--lenden" aria-hidden="true">
-        <ShieldCheck size={13} />
-        <span>SQLite · zero cloud</span>
-      </div>
+      <p className="plate-caption" aria-hidden="true">
+        <span>Fig. 03</span>
+        <span>Illustrative UI preview · Len-Den v1.2.0</span>
+      </p>
     </div>
   );
 }

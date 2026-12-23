@@ -54,10 +54,9 @@ export function SignalGrid() {
 
       const reach = width < 640 ? 132 : 184;
       const palette = [
-        [200, 245, 96],
-        [95, 230, 224],
-        [185, 166, 255],
-        [255, 189, 107],
+        [255, 107, 69],
+        [255, 152, 112],
+        [243, 239, 230],
       ];
 
       for (let row = 0; row < rows; row += 1) {

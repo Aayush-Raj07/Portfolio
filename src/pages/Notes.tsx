@@ -1,7 +1,6 @@
 import { Link } from 'react-router-dom';
 import { ArrowRight, ArrowUpRight } from 'lucide-react';
 import { Seo } from '../components/Seo';
-import { TiltCard } from '../components/TiltCard';
 import { NOTES, noteReadingMinutes } from '../data/notes';
 import { getCaseStudy } from '../data/projects';
 
@@ -12,7 +11,7 @@ export function Notes() {
 
       <header className="page-hero">
         <div className="container">
-          <p className="eyebrow">Notes</p>
+          <p className="eyebrow">Notes — Field journal</p>
           <h1 className="page-title">
             Notes from <em>the build.</em>
           </h1>
@@ -26,38 +25,33 @@ export function Notes() {
 
       <section className="notes-page" aria-label="All notes">
         <div className="container">
-          <div className="notes-index-grid reveal">
+          <div className="notes-index-grid">
             {NOTES.map((note) => {
               const study = getCaseStudy(note.projectSlug);
               const minutes = noteReadingMinutes(note);
               return (
-                <div className="note-index-item" key={note.slug}>
-                  <TiltCard
-                    maxTilt={1.8}
-                    className={`note-index-wrap note-card--${note.accent}`}
-                  >
-                    <Link className="note-index-card" to={`/notes/${note.slug}`}>
-                      <div className="note-top">
-                        <span className="note-index">{note.index}</span>
-                        <span className="note-topic">{note.topic}</span>
-                      </div>
-                      <h2>{note.title}</h2>
-                      <p>{note.summary}</p>
-                      <span className="note-foot">
-                        <span>{minutes} min read</span>
-                        <span className="note-more">
-                          Read note <ArrowRight size={14} aria-hidden="true" />
-                        </span>
+                <article className="note-index-item reveal" key={note.slug}>
+                  <Link className="note-index-card" to={`/notes/${note.slug}`}>
+                    <div className="note-top">
+                      <span className="note-index">{note.index}</span>
+                      <span className="note-topic">{note.topic}</span>
+                    </div>
+                    <h2>{note.title}</h2>
+                    <p>{note.summary}</p>
+                    <span className="note-foot">
+                      <span>{minutes} min read</span>
+                      <span className="note-more">
+                        Read note <ArrowRight size={14} aria-hidden="true" />
                       </span>
-                      {study && (
-                        <span className="note-project">
-                          From the {study.title} build
-                          <ArrowUpRight size={13} aria-hidden="true" />
-                        </span>
-                      )}
-                    </Link>
-                  </TiltCard>
-                </div>
+                    </span>
+                    {study && (
+                      <span className="note-project">
+                        From the {study.title} build
+                        <ArrowUpRight size={13} aria-hidden="true" />
+                      </span>
+                    )}
+                  </Link>
+                </article>
               );
             })}
           </div>
@@ -69,8 +63,8 @@ export function Notes() {
                 Every note started as <em>a real decision.</em>
               </h2>
               <p>
-                Read how each product came together — the problem, the trade-offs, the tests and
-                the limits I’m honest about.
+                Read how each product came together — the problem, the trade-offs, the tests
+                and the limits I’m honest about.
               </p>
             </div>
             <div className="notes-cta-actions">

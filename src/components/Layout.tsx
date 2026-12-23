@@ -37,7 +37,9 @@ export function Layout() {
 
     let attempts = 0;
     let frame = 0;
+    let cancelled = false;
     const tryScroll = () => {
+      if (cancelled) return;
       const target = document.getElementById(hash);
       if (target) {
         const instant = isFirst || pathChanged || reduced;
@@ -50,18 +52,28 @@ export function Layout() {
         frame = requestAnimationFrame(tryScroll);
       }
     };
-    frame = requestAnimationFrame(tryScroll);
-    return () => cancelAnimationFrame(frame);
+
+    // Web-font swap can change the height of everything above the target;
+    // wait for fonts before landing on the hash so the section isn't left
+    // a hundred pixels off. Fonts are usually already cached, so this is
+    // a microtask for ordinary in-page navigation.
+    const start = () => {
+      if (cancelled) return;
+      frame = requestAnimationFrame(tryScroll);
+    };
+    if (document.fonts && document.fonts.status !== 'loaded') {
+      document.fonts.ready.then(start, start);
+    } else {
+      start();
+    }
+    return () => {
+      cancelled = true;
+      cancelAnimationFrame(frame);
+    };
   }, [location.key, location.pathname, location.hash]);
 
   return (
     <>
-      <div className="aurora-bg" aria-hidden="true">
-        <span className="aurora-blob aurora-blob--lime" />
-        <span className="aurora-blob aurora-blob--violet" />
-        <span className="aurora-blob aurora-blob--cyan" />
-        <span className="aurora-blob aurora-blob--amber" />
-      </div>
       <a className="skip-link" href="#main">
         Skip to content
       </a>

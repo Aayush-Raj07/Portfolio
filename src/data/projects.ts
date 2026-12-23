@@ -28,6 +28,8 @@ export type CaseStudy = {
   tagline: string;
   description: string;
   cardSummary: string;
+  cardProblem: string;
+  cardBuilt: string;
   role: string;
   visual: 'cropcare' | 'focushero' | 'lenden';
   stack: string[];
@@ -50,6 +52,10 @@ export const CASE_STUDIES: CaseStudy[] = [
       'An AI crop-care platform that turns a plant photo into a structured diagnosis, treatment plan and printable report — in seven languages.',
     cardSummary:
       'One plant photo becomes a structured diagnosis, organic and chemical treatment plans and a printable report — in seven languages.',
+    cardProblem:
+      'Plant care advice is generic and slow — a search result cannot look at the leaf in front of you or account for the weather where it actually grows.',
+    cardBuilt:
+      'A photo-to-diagnosis pipeline with location-aware Gemini prompts, PostgreSQL history, printable reports and weekly email reminders.',
     role: 'End-to-end',
     visual: 'cropcare',
     stack: [
@@ -152,6 +158,10 @@ export const CASE_STUDIES: CaseStudy[] = [
       'A calm, local-first time and habit tracker that turns daily consistency into a year-long heatmap — on the web and as a signed Android app.',
     cardSummary:
       'A local-first yearly time and habit tracker with per-activity targets, a Monday-first heatmap and a signed Android build.',
+    cardProblem:
+      'Streak apps stop at streaks and flatten every habit onto one scale, so a twenty-minute habit looks empty beside a three-hour one.',
+    cardBuilt:
+      'Per-activity year heatmaps, timers, effective-dated targets, streaks, insights, JSON/CSV backup and a signed Capacitor Android app.',
     role: 'Solo',
     visual: 'focushero',
     stack: ['React 18', 'Vite', 'TypeScript', 'Capacitor 8', 'PWA', 'Vitest', 'Vercel'],
@@ -264,6 +274,10 @@ export const CASE_STUDIES: CaseStudy[] = [
       'An offline-first personal money ledger for loans, repayments and group expenses — with deterministic UPI receipt parsing and zero accounts, ads or cloud sync.',
     cardSummary:
       'An offline-first ledger for loans, repayments and group expenses, with integer-paise math and a deterministic UPI receipt parser.',
+    cardProblem:
+      'Splitting a dinner or tracking a small loan should not require a sign-up, a bank connection or a cloud account.',
+    cardBuilt:
+      'An integer-paise ledger, exact group splits, a deterministic UPI receipt parser, on-device SQLite, JSON backup and a signed Expo APK.',
     role: 'Solo',
     visual: 'lenden',
     stack: [

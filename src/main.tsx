@@ -15,13 +15,11 @@ createRoot(document.getElementById('root')!).render(
   </StrictMode>,
 );
 
-// GSAP animation engine — runs after first paint
-// Reveal-on-scroll stays with the existing useRevealOnScroll hook in Layout.tsx
+// Restrained GSAP layer — runs after first paint, no-ops for reduced motion.
+// Scroll reveals stay with the existing useRevealOnScroll hook in Layout.tsx.
 setTimeout(() => {
   import('./lib/GSAPAnimations').then((mod) => {
     mod.initHeroIntro();
-    mod.initCursorAura();
-    mod.initCardFactHovers();
-    mod.initScrollTriggers();
+    mod.initPlateDrift();
   });
 }, 120);

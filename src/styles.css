@@ -1,10 +1,5 @@
 @import './styles/base.css';
-@import './styles/hero.css';
-@import './styles/work.css';
-@import './styles/visuals.css';
-@import './styles/sections.css';
-@import './styles/motion.css';
+@import './styles/home.css';
 @import './styles/pages.css';
 @import './styles/demos.css';
 @import './styles/responsive.css';
-@import './styles/color.css';
