@@ -14,3 +14,14 @@ createRoot(document.getElementById('root')!).render(
     <App />
   </StrictMode>,
 );
+
+// GSAP animation engine — runs after first paint
+// Only init functions that don't conflict with the existing reveal system
+setTimeout(() => {
+  import('./lib/GSAPAnimations').then((mod) => {
+    mod.initCursorSpotlight();
+    mod.initCardFactHovers();
+    // initScrollReveals() is handled by the existing useRevealOnScroll hook in Layout.tsx
+    mod.initScrollTriggers(); // opt-in via data-scrub attributes
+  });
+}, 200);
