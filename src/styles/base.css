@@ -394,6 +394,12 @@ button:focus-visible {
   color: var(--lime);
 }
 
+.nav-resume[aria-current='page'] {
+  border-color: rgba(200, 245, 96, 0.5);
+  background: rgba(200, 245, 96, 0.08);
+  color: var(--lime);
+}
+
 /* ---------- Reveal on scroll ---------- */
 
 .js .reveal {

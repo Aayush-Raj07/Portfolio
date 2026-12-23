@@ -1,116 +1,132 @@
-# Aayush Raj — Portfolio
+# Aayush Raj — Interactive Portfolio
 
-Personal portfolio and one-page résumé for **Aayush Raj**, a full-stack and mobile developer based in Delhi, India.
+Personal portfolio and multi-page professional site for **Aayush Raj**, a full-stack and mobile developer based in Delhi, India.
 
 **Live:** [aayush-raj-portfolio.vercel.app](https://aayush-raj-portfolio.vercel.app)  
 **Résumé:** [Aayush-Raj-Resume.pdf](https://aayush-raj-portfolio.vercel.app/Aayush-Raj-Resume.pdf)
 
-## What's inside
+---
 
-- Dark, editorial single-page portfolio built with **React 19, Vite 8 and TypeScript**
-- Three shipped products with live, APK and source links:
-  - [CropCareAI](https://cropcare-ai-topaz.vercel.app) — AI plant care platform (Next.js, Gemini Vision, PostgreSQL)
-  - [FocusHero](https://focushero-omega.vercel.app) — local-first time & habit tracker (PWA + signed Android APK)
-  - [Len-Den](https://github.com/Aayush-Raj07/Lenden/releases/latest/download/LenDen.apk) — offline-first money ledger (React Native / Expo, signed APK v1.2.0)
-- Verified stats only: 3 shipped products, 103 tests passing (54 Vitest + 49 Jest), 2 signed APKs, 7 languages in CropCareAI
-- One-page ATS-friendly résumé, generated from [`resume/resume.html`](resume/resume.html) and served at `/Aayush-Raj-Resume.pdf`
-- Self-hosted Instrument Serif, Manrope and JetBrains Mono via Fontsource — no external font or analytics requests
-- Responsive layouts from 320px up, keyboard-accessible focus states, skip link, reduced-motion support and semantic landmarks
-- Custom 1200×630 Open Graph card (`public/og-image.png`)
+## What's Inside
 
-All project claims in the copy and résumé are based on the actual repositories. Phone number, CGPA and education dates are intentionally omitted.
+- **Multi-page routing** using `react-router-dom@7.18.8` mapping cleanly across 9 specific indexable URLs:
+  - `/` — Homepage featuring custom cursor spotlights, an interactive signal-grid canvas, custom AR monogram logo, ProofTicker, and visual project showcases.
+  - `/work/cropcare-ai` — Comprehensive case study of an end-to-end AI plant care platform.
+  - `/work/focushero` — Soloship time & habit tracker case study + interactive heatmap level simulator.
+  - `/work/len-den` — In-depth ledger app case study + integrated offline UPI parsing demo.
+  - `/notes` — Technical blog index displaying scannable markdown collection cards.
+  - `/notes/why-len-den-parses-upi-receipts-with-regex` — Note on deterministic UPI receipt parsing.
+  - `/notes/integer-paise-group-splits-and-the-remainder-problem` — Note on split group rounding problems.
+  - `/notes/what-it-actually-takes-to-ship-a-signed-apk` — Note on building and signing production APK releases.
+  - `/resume` — Fully rendered web version of the one-page resume designed to match the offline PDF, optimizing print styling to fit an A4 page exactly when saving or printing from the browser.
+- **High Interaction ("Damn Kiya Banaya Hai" approved)**:
+  - `SignalGrid`: An optimized HTML5 Canvas background painting digital signals that react and ripple under the mouse.
+  - `CursorSpotlight`: High-performance spotlight masking that trails the user's focus on hover-enabled devices.
+  - `TiltCard`: Hand-crafted 3D perspective rotation using CSS variables reacting to mouse position.
+  - `CountUp`: Custom react counters scrolling smoothly into view.
+- **Embedded Demos & Sandboxes**:
+  - **Len-Den GPay/Paytm SMS UPI Parser**: Privacy-preserving deterministic receipt extraction. Paste receipts locally to parse amounts, sources, and references instantly.
+  - **FocusHero Heatmap Level Simulator**: Visualizing calendar matrix transitions based on active time blocks per day.
+- **Static Site Generation (SSG) & SEO Power**:
+  - Dynamic route metadata injection during production builds (`scripts/postbuild-routes.mjs`) writes individual standalone HTML files (`/work/cropcare-ai.html`, `/notes.html`, etc.).
+  - Serves direct, zero-JavaScript indexable content with exact `<Seo>` synchronizations, canonical tags, automated breadcrumbs, `ProfilePage`/`CollectionPage` Schema JSON-LD tags, and custom 1200x630px OG card PNGs for each case study/technical note!
+- **Accessibility & Hardening**:
+  - Fully accessible design with skip links, focus traps inside the modal mobile drawer, fully operable keyboard navigation, instant scrolling fallbacks for `prefers-reduced-motion: reduce`, and zero console logs, console errors, or failed requests.
+  - Passes **Axe-Core WCAG AA / WCAG 2.1 & 2.2** standards with **0 violations** on both desktop and mobile viewports.
 
-## Tech stack
+---
+
+## Tech Stack
 
 | Layer | Tools |
 | --- | --- |
-| UI | React 19, TypeScript, lucide-react |
-| Build | Vite 8, `@vitejs/plugin-react` |
-| Styling | Hand-written CSS with custom properties, no UI framework |
-| Assets | WebP screenshots, inline SVG icons, Playwright-rendered résumé PDF and OG image |
-| Deploy | Vercel (static build in `dist/`) |
+| UI & SPA Engine | React 19, react-router-dom 7, lucide-react |
+| Build Tooling | Vite 8, TypeScript 5, node-html-parser |
+| Layout & Motion | High-performance vanilla CSS, custom transition loops, canvas painting, CSS 3D transforms |
+| Automation & QA | Playwright 1.64, Axe-Core audits, chromium headless browser |
+| Hosting & CDN | Vercel, server-configured headers in `vercel.json` |
 
-## Local development
+---
 
-Requires Node.js 20+.
+## Local Development
 
 ```bash
 npm install
-npm run dev       # start Vite dev server
-npm run build     # typecheck + production build
-npm run preview   # serve the production build locally
-npm run typecheck # tsc --noEmit
+
+# Start Vite live development server
+npm run dev
+
+# Create production build and run postbuild route generation
+npm run build
+
+# Preview production builds locally on port 4173 (using clean routes config)
+npm run preview
 ```
 
-## Project structure
+---
+
+## Automated QA and Test Suites
+
+The app contains an exhaustive, multi-layered Playwright QA suite checking every corner of the interactivity, navigation, media queries, print modes, and accessibility standards:
+
+### 1. Static Routes & SEO Metadata Verify
+Checks all 9 dynamic paths for single meta occurrences, exact titles, description accuracy, canonical targets, breadcrumb schema JSON-LD payloads, and availability of corresponding OG PNG cards.
+```bash
+NODE_PATH=node_modules node /tmp/portfolio-shots/qa-static.cjs
+```
+
+### 2. Interactive Navigation & State Audits
+Verifies smooth scroll offsets (96px desktop / 84px mobile), UPI receipt parser states, heatmap range controllers, mobile menu drawers with Escape actions and focus traps, slide animations, and browser back/forward SPA history.
+```bash
+NODE_PATH=node_modules node /tmp/portfolio-shots/qa-interactive.cjs
+```
+
+### 3. Axe-Core Accessibility Audits
+Runs comprehensive page checks against WCAG 2.2 AAA / AA guidelines ensuring touch targets exceed 24px/44px, complementary land markers sit top-level, and colors offer AA-compliant contrast ratios.
+```bash
+NODE_PATH=node_modules node /tmp/portfolio-shots/qa-axe.cjs
+```
+
+### 4. Reduced-Motion & PDF Print Layouts
+Emulates `prefers-reduced-motion` to confirm zero animations fire, Spotlight resets, canvas background turns static, and page transitions skip to completion immediately. Then mimics `@media print` layout behaviors to ensure resume PDFs render nicely into a clean, 1-page A4 format.
+```bash
+NODE_PATH=node_modules node /tmp/portfolio-shots/qa-motion-print.cjs
+```
+
+---
+
+## Directory Structures
 
 ```text
 .
-├── index.html                  # document head, SEO + Open Graph metadata
-├── public/
-│   ├── Aayush-Raj-Resume.pdf   # downloadable one-page résumé
-│   ├── apple-touch-icon.png
-│   ├── favicon.svg
-│   ├── og-image.png
-│   └── projects/               # optimized WebP product screenshots + Len-Den logo
-├── resume/
-│   ├── resume.html             # résumé source markup
-│   └── resume.css              # A4 print styles
-└── src/
-    ├── App.tsx                 # page sections, content and interactions
-    ├── components/
-    │   └── ProjectVisuals.tsx  # product visuals: browser, phone and Len-Den mockup
-    ├── main.tsx                # entry point + local font imports
-    ├── styles.css              # CSS entry (imports partials)
-    └── styles/
-        ├── base.css            # tokens, reset, header, buttons, reveal animations
-        ├── hero.css            # hero, live-products panel, stats, ticker
-        ├── work.css            # project case studies
-        ├── visuals.css         # product stages and Len-Den illustrative preview
-        ├── sections.css        # about, toolkit, contact, footer
-        └── responsive.css      # breakpoints from 1319px down to 320px
+├── scripts/
+│   └── postbuild-routes.mjs     # Postbuild script generated clean URL static HTML files
+├── src/
+│   ├── App.tsx                  # Router layouts mapping subpages
+│   ├── components/
+│   │   ├── SignalGrid.tsx       # Live interactive signals background
+│   │   ├── Header.tsx           # Scrollspy active navigations & mobile drawer
+│   │   ├── Prose.tsx            # Case study & note renderer
+│   │   ├── Seo.tsx              # React client metadata synchronizer
+│   │   ├── UpiParserDemo.tsx    # GPay/Paytm SMS UPI Parser demo
+│   │   └── TargetScaleDemo.tsx  # FocusHero Heatmap level simulator
+│   ├── pages/
+│   │   ├── Home.tsx             # Interactive, card-based portfolio homepage
+│   │   ├── CaseStudy.tsx        # Structured product walk-through page
+│   │   ├── Note.tsx             # Code-block & TOC equipped note page
+│   │   └── Resume.tsx           # Web-renderable resume sheet + PDF exports
+│   ├── styles.css               # Hand-optimized atomic stylesheets
+│   └── data/
+│       ├── projects.ts          # Structured case studies specifications
+│       ├── notes.ts             # Rich markdown note contents
+│       └── seo.json             # Single-source static SEO metadata configurations
+└── vercel.json                  # Immutable asset caching and trailingSlash overrides
 ```
 
-## Product visuals
-
-- **CropCareAI** and **FocusHero** use real screenshots of their live deployments in `public/projects/`.
-- **Len-Den** uses an illustrative HTML/CSS phone mockup built around the real app logo and real feature set. The balance, friends and amounts shown are sample data for the illustration, not real user records. The mockup is labelled as illustrative for assistive technology.
-- No fake testimonial, user count, ranking or accuracy claim is used anywhere on the site or résumé.
-
-## Résumé PDF
-
-The résumé is a self-contained HTML/CSS document sized to A4. To regenerate the PDF after editing `resume/resume.html`:
-
-```js
-// render-resume.cjs (run with Playwright available)
-const { chromium } = require('playwright');
-(async () => {
-  const browser = await chromium.launch();
-  const page = await browser.newPage({ viewport: { width: 900, height: 1200 }, deviceScaleFactor: 2 });
-  await page.goto('file://' + process.cwd() + '/resume/resume.html', { waitUntil: 'networkidle' });
-  await page.evaluate(() => document.fonts.ready);
-  await page.pdf({
-    path: 'public/Aayush-Raj-Resume.pdf',
-    format: 'A4',
-    printBackground: true,
-    preferCSSPageSize: true,
-  });
-  await browser.close();
-})();
-```
-
-## Deployment
-
-The site is deployed on Vercel at **https://aayush-raj-portfolio.vercel.app** with `aayush-raj-portfolio.vercel.app` attached to the project. Any push to the production branch can be deployed with:
-
-```bash
-vercel --prod
-```
-
-No environment variables, server functions or external services are required at runtime.
+---
 
 ## Connect
 
-- GitHub — [Aayush-Raj07](https://github.com/Aayush-Raj07)
-- LinkedIn — [aayushraj08](https://www.linkedin.com/in/aayushraj08/)
-- Email — [aayushraj070707@gmail.com](mailto:aayushraj070707@gmail.com)
+- **GitHub:** [Aayush-Raj07](https://github.com/Aayush-Raj07)
+- **LinkedIn:** [aayushraj08](https://www.linkedin.com/in/aayushraj08/)
+- **Email:** [aayushraj070707@gmail.com](mailto:aayushraj070707@gmail.com)

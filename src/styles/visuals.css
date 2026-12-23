@@ -131,7 +131,7 @@
     0 0 0 1px rgba(255, 255, 255, 0.13);
 }
 
-.project:hover .browser {
+:is(.project, .tilt):hover .browser {
   transform: translateY(-6px);
 }
 
@@ -274,7 +274,7 @@
     0 0 0 1px rgba(255, 255, 255, 0.15);
 }
 
-.project:hover .phone {
+:is(.project, .tilt):hover .phone {
   transform: translateY(-4px) rotate(0.8deg);
 }
 
@@ -437,7 +437,7 @@
   transition: transform 0.65s var(--ease);
 }
 
-.project:hover .lenden-phone {
+:is(.project, .tilt):hover .lenden-phone {
   transform: translate(-50%, calc(-50% - 6px));
 }
 

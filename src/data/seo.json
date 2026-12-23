@@ -1,0 +1,231 @@
+{
+  "/": {
+    "title": "Aayush Raj — Full-Stack & Mobile Developer",
+    "description": "Aayush Raj is a full-stack and mobile developer in Delhi, India, building AI-powered web platforms and offline-first Android apps. Explore CropCareAI, FocusHero and Len-Den.",
+    "image": "/og-image.png",
+    "imageAlt": "Aayush Raj — I build software that actually ships. CropCareAI, FocusHero and Len-Den.",
+    "type": "website",
+    "jsonLd": [
+      {
+        "@context": "https://schema.org",
+        "@type": "Person",
+        "@id": "https://aayush-raj-portfolio.vercel.app/#person",
+        "name": "Aayush Raj",
+        "url": "https://aayush-raj-portfolio.vercel.app/",
+        "email": "mailto:aayushraj070707@gmail.com",
+        "jobTitle": "Full-Stack & Mobile Developer",
+        "address": {
+          "@type": "PostalAddress",
+          "addressLocality": "Delhi",
+          "addressCountry": "IN"
+        },
+        "affiliation": {
+          "@type": "CollegeOrUniversity",
+          "name": "Newton School of Technology"
+        },
+        "sameAs": [
+          "https://github.com/Aayush-Raj07",
+          "https://www.linkedin.com/in/aayushraj08/"
+        ],
+        "knowsAbout": [
+          "React",
+          "Next.js",
+          "React Native",
+          "TypeScript",
+          "PostgreSQL",
+          "SQLite",
+          "Gemini Vision",
+          "Android"
+        ]
+      },
+      {
+        "@context": "https://schema.org",
+        "@type": "WebSite",
+        "name": "Aayush Raj — Portfolio",
+        "url": "https://aayush-raj-portfolio.vercel.app/",
+        "author": { "@id": "https://aayush-raj-portfolio.vercel.app/#person" }
+      }
+    ]
+  },
+  "/work/cropcare-ai": {
+    "title": "CropCareAI case study — Aayush Raj",
+    "description": "How I built CropCareAI end to end: Gemini Vision plant diagnosis, location-aware care, PostgreSQL history, printable reports and weekly reminders in seven languages.",
+    "image": "/og/work-cropcare-ai.png",
+    "imageAlt": "CropCareAI case study — AI plant care platform by Aayush Raj.",
+    "type": "article",
+    "jsonLd": [
+      {
+        "@context": "https://schema.org",
+        "@type": "CreativeWork",
+        "name": "CropCareAI case study",
+        "headline": "CropCareAI — plant disease diagnosis, from a single photo",
+        "description": "An AI crop-care platform that turns a plant photo into a structured diagnosis, treatment plan and printable report — in seven languages.",
+        "url": "https://aayush-raj-portfolio.vercel.app/work/cropcare-ai",
+        "image": "https://aayush-raj-portfolio.vercel.app/og/work-cropcare-ai.png",
+        "author": { "@type": "Person", "name": "Aayush Raj", "url": "https://aayush-raj-portfolio.vercel.app/" },
+        "about": "CropCareAI — AI plant care platform"
+      }
+    ]
+  },
+  "/work/focushero": {
+    "title": "FocusHero case study — Aayush Raj",
+    "description": "How I built FocusHero solo: per-activity heatmap thresholds, target history, local-first persistence, 54 Vitest tests and a signed Capacitor Android APK.",
+    "image": "/og/work-focushero.png",
+    "imageAlt": "FocusHero case study — local-first yearly time and habit tracker by Aayush Raj.",
+    "type": "article",
+    "jsonLd": [
+      {
+        "@context": "https://schema.org",
+        "@type": "CreativeWork",
+        "name": "FocusHero case study",
+        "headline": "FocusHero — a year of focus, one square at a time",
+        "description": "A calm, local-first time and habit tracker that turns daily consistency into a year-long heatmap — on the web and as a signed Android app.",
+        "url": "https://aayush-raj-portfolio.vercel.app/work/focushero",
+        "image": "https://aayush-raj-portfolio.vercel.app/og/work-focushero.png",
+        "author": { "@type": "Person", "name": "Aayush Raj", "url": "https://aayush-raj-portfolio.vercel.app/" },
+        "about": "FocusHero — local-first time and habit tracker"
+      }
+    ]
+  },
+  "/work/len-den": {
+    "title": "Len-Den case study — Aayush Raj",
+    "description": "How I built Len-Den: an offline-first Android ledger with integer-paise accounting, deterministic UPI receipt parsing, SQLite storage and 49 Jest tests.",
+    "image": "/og/work-len-den.png",
+    "imageAlt": "Len-Den case study — offline-first personal money ledger by Aayush Raj.",
+    "type": "article",
+    "jsonLd": [
+      {
+        "@context": "https://schema.org",
+        "@type": "CreativeWork",
+        "name": "Len-Den case study",
+        "headline": "Len-Den — your money, your device",
+        "description": "An offline-first personal money ledger for loans, repayments and group expenses — with deterministic UPI receipt parsing and zero accounts, ads or cloud sync.",
+        "url": "https://aayush-raj-portfolio.vercel.app/work/len-den",
+        "image": "https://aayush-raj-portfolio.vercel.app/og/work-len-den.png",
+        "author": { "@type": "Person", "name": "Aayush Raj", "url": "https://aayush-raj-portfolio.vercel.app/" },
+        "about": "Len-Den — offline-first personal money ledger"
+      }
+    ]
+  },
+  "/notes": {
+    "title": "Notes — Aayush Raj",
+    "description": "Technical notes on deterministic UPI receipt parsing, integer-paise accounting and shipping signed Android APKs, grounded in CropCareAI, FocusHero and Len-Den.",
+    "image": "/og/notes.png",
+    "imageAlt": "Technical notes by Aayush Raj — parsing, money math and Android releases.",
+    "type": "website",
+    "jsonLd": [
+      {
+        "@context": "https://schema.org",
+        "@type": "CollectionPage",
+        "name": "Notes by Aayush Raj",
+        "description": "Technical notes on deterministic UPI receipt parsing, integer-paise accounting and shipping signed Android APKs.",
+        "url": "https://aayush-raj-portfolio.vercel.app/notes",
+        "author": { "@type": "Person", "name": "Aayush Raj", "url": "https://aayush-raj-portfolio.vercel.app/" },
+        "hasPart": [
+          {
+            "@type": "TechArticle",
+            "headline": "Why Len-Den parses UPI receipts with regex, not OCR",
+            "url": "https://aayush-raj-portfolio.vercel.app/notes/why-len-den-parses-upi-receipts-with-regex"
+          },
+          {
+            "@type": "TechArticle",
+            "headline": "Integer paise, group splits, and the remainder problem",
+            "url": "https://aayush-raj-portfolio.vercel.app/notes/integer-paise-group-splits-and-the-remainder-problem"
+          },
+          {
+            "@type": "TechArticle",
+            "headline": "What it actually takes to ship a signed APK",
+            "url": "https://aayush-raj-portfolio.vercel.app/notes/what-it-actually-takes-to-ship-a-signed-apk"
+          }
+        ]
+      }
+    ]
+  },
+  "/notes/why-len-den-parses-upi-receipts-with-regex": {
+    "title": "Why Len-Den parses UPI receipts with regex, not OCR — Notes",
+    "description": "How Len-Den turns pasted UPI receipt text into reviewable fields offline with pure regex functions, 33 Jest tests, warnings and review-before-save.",
+    "image": "/og/note-regex.png",
+    "imageAlt": "Note: Why Len-Den parses UPI receipts with regex, not OCR.",
+    "type": "article",
+    "jsonLd": [
+      {
+        "@context": "https://schema.org",
+        "@type": "TechArticle",
+        "headline": "Why Len-Den parses UPI receipts with regex, not OCR",
+        "description": "How Len-Den turns pasted UPI receipt text into reviewable fields offline with pure regex functions, 33 Jest tests, warnings and review-before-save.",
+        "url": "https://aayush-raj-portfolio.vercel.app/notes/why-len-den-parses-upi-receipts-with-regex",
+        "image": "https://aayush-raj-portfolio.vercel.app/og/note-regex.png",
+        "author": { "@type": "Person", "name": "Aayush Raj", "url": "https://aayush-raj-portfolio.vercel.app/" },
+        "publisher": { "@type": "Person", "name": "Aayush Raj", "url": "https://aayush-raj-portfolio.vercel.app/" },
+        "about": "UPI receipt parsing in Len-Den",
+        "inLanguage": "en"
+      }
+    ]
+  },
+  "/notes/integer-paise-group-splits-and-the-remainder-problem": {
+    "title": "Integer paise, group splits, and the remainder problem — Notes",
+    "description": "Why Len-Den stores money in whole paise, how equal splits distribute leftover paise deterministically, and how group expenses map to per-friend ledger entries.",
+    "image": "/og/note-paise.png",
+    "imageAlt": "Note: Integer paise, group splits, and the remainder problem.",
+    "type": "article",
+    "jsonLd": [
+      {
+        "@context": "https://schema.org",
+        "@type": "TechArticle",
+        "headline": "Integer paise, group splits, and the remainder problem",
+        "description": "Why Len-Den stores money in whole paise, how equal splits distribute leftover paise deterministically, and how group expenses map to per-friend ledger entries.",
+        "url": "https://aayush-raj-portfolio.vercel.app/notes/integer-paise-group-splits-and-the-remainder-problem",
+        "image": "https://aayush-raj-portfolio.vercel.app/og/note-paise.png",
+        "author": { "@type": "Person", "name": "Aayush Raj", "url": "https://aayush-raj-portfolio.vercel.app/" },
+        "publisher": { "@type": "Person", "name": "Aayush Raj", "url": "https://aayush-raj-portfolio.vercel.app/" },
+        "about": "Integer-paise accounting in Len-Den",
+        "inLanguage": "en"
+      }
+    ]
+  },
+  "/notes/what-it-actually-takes-to-ship-a-signed-apk": {
+    "title": "What it actually takes to ship a signed APK — Notes",
+    "description": "Release engineering lessons from FocusHero and Len-Den: Capacitor and EAS signing, Android WebView persistence, native reminders and honest distribution limits.",
+    "image": "/og/note-apk.png",
+    "imageAlt": "Note: What it actually takes to ship a signed APK.",
+    "type": "article",
+    "jsonLd": [
+      {
+        "@context": "https://schema.org",
+        "@type": "TechArticle",
+        "headline": "What it actually takes to ship a signed APK",
+        "description": "Release engineering lessons from FocusHero and Len-Den: Capacitor and EAS signing, Android WebView persistence, native reminders and honest distribution limits.",
+        "url": "https://aayush-raj-portfolio.vercel.app/notes/what-it-actually-takes-to-ship-a-signed-apk",
+        "image": "https://aayush-raj-portfolio.vercel.app/og/note-apk.png",
+        "author": { "@type": "Person", "name": "Aayush Raj", "url": "https://aayush-raj-portfolio.vercel.app/" },
+        "publisher": { "@type": "Person", "name": "Aayush Raj", "url": "https://aayush-raj-portfolio.vercel.app/" },
+        "about": "Shipping signed Android APKs for FocusHero and Len-Den",
+        "inLanguage": "en"
+      }
+    ]
+  },
+  "/resume": {
+    "title": "Résumé — Aayush Raj",
+    "description": "Aayush Raj's résumé: full-stack and mobile developer in Delhi, India, building CropCareAI, FocusHero and Len-Den. View online or download the one-page PDF.",
+    "image": "/og/resume.png",
+    "imageAlt": "Résumé of Aayush Raj — full-stack and mobile developer.",
+    "type": "profile",
+    "jsonLd": [
+      {
+        "@context": "https://schema.org",
+        "@type": "ProfilePage",
+        "name": "Aayush Raj — Résumé",
+        "url": "https://aayush-raj-portfolio.vercel.app/resume",
+        "mainEntity": {
+          "@type": "Person",
+          "name": "Aayush Raj",
+          "jobTitle": "Full-Stack & Mobile Developer",
+          "email": "mailto:aayushraj070707@gmail.com",
+          "address": { "@type": "PostalAddress", "addressLocality": "Delhi", "addressCountry": "IN" },
+          "sameAs": ["https://github.com/Aayush-Raj07", "https://www.linkedin.com/in/aayushraj08/"],
+          "affiliation": { "@type": "CollegeOrUniversity", "name": "Newton School of Technology" }
+        }
+      }
+    ]
+  }
+}
