@@ -3,7 +3,7 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="theme-color" content="#fff4f8">
+  <meta name="theme-color" content="#f2f7ff">
   <meta name="description" content="Aayush Raj — developer, product builder and robotics enthusiast. I turn everyday problems into useful software.">
   <title>Aayush Raj — Developer & Product Builder</title>
   <link rel="icon" type="image/svg+xml" href="/favicon.svg">
@@ -20,7 +20,7 @@
   <header class="header">
     <a class="brand" href="#home" aria-label="Aayush Raj home"><span class="brand-mark">AR</span><span>AAYUSH RAJ</span></a>
     <nav class="nav" aria-label="Main navigation">
-      <a href="#work">Work</a><a href="#about">About</a><a href="#toolkit">Toolkit</a><a href="#opensource">Open source</a>
+      <a href="#work">Work</a><a href="#about">About</a><a href="#toolkit">Toolkit</a><a href="#opensource">Open source</a><a class="nav-resume" href="assets/Aayush_Raj_Resume.pdf" download>Resume ↗</a>
     </nav>
     <a class="nav-cta" href="#contact">Let's talk <span>↗</span></a>
     <button class="menu-toggle" aria-label="Toggle navigation" aria-expanded="false">☰</button>
@@ -35,15 +35,49 @@
           <h1>Aayush<br>Raj<span class="lime">.</span></h1>
           <p class="hero-intro">I build software that makes everyday problems easier to solve.</p>
           <p class="hero-detail">I enjoy taking an idea from a real-life problem to a working product — experimenting with features, learning new tools, and figuring things out along the way.</p>
-          <div class="hero-actions"><a class="button button-lime" href="#work">Explore my work <span>↓</span></a><a class="button button-outline" href="https://github.com/Aayush-Raj07" target="_blank" rel="noreferrer">GitHub ↗</a></div>
+          <div class="hero-actions"><a class="button button-lime" href="#work">Explore my work <span>↓</span></a><a class="button button-outline" href="https://github.com/Aayush-Raj07" target="_blank" rel="noreferrer">GitHub ↗</a><a class="button button-resume" href="assets/Aayush_Raj_Resume.pdf" download>Download resume ↓</a></div>
           <div class="hero-tags"><span>FULL-STACK DEVELOPMENT</span><span>PRODUCT ENGINEERING</span><span>ROBOTICS</span></div>
         </div>
-        <aside class="hero-side portrait-hero" aria-label="Aayush illustrated portrait">
-          <div class="portrait-frame">
-            <img class="portrait-open-eyes" src="assets/aayush-cartoon.png" alt="Cartoon portrait of Aayush Raj" width="1254" height="1254" fetchpriority="high">
-            <img class="portrait-blink-layer" src="assets/aayush-eyes-closed-overlay.png" alt="" aria-hidden="true" width="1254" height="1254">
-            <span class="portrait-label">AAYUSH RAJ · BUILDER</span>
-            <span class="portrait-spark spark-one">✳</span><span class="portrait-spark spark-two">✦</span>
+        <aside class="hero-side" aria-label="Animated illustration representing software, AI and robotics">
+          <div class="hero-motion-scene" id="heroMotionScene">
+            <div class="scene-grid" aria-hidden="true"></div>
+            <div class="scene-topline"><span>IDEAS → SYSTEMS</span><span>LIVE / 001</span></div>
+            <div class="orbit orbit-one" aria-hidden="true"><i></i></div>
+            <div class="orbit orbit-two" aria-hidden="true"><i></i></div>
+            <div class="orbit orbit-three" aria-hidden="true"><i></i></div>
+            <div class="core-glow" aria-hidden="true"></div>
+            <div class="cube-stage" aria-hidden="true">
+              <div class="cube">
+                <span class="cube-face cube-front"><b>01</b><small>BUILD</small></span>
+                <span class="cube-face cube-back"></span>
+                <span class="cube-face cube-right"><b>AI</b></span>
+                <span class="cube-face cube-left"><b>DEV</b></span>
+                <span class="cube-face cube-top">✳</span>
+                <span class="cube-face cube-bottom"></span>
+              </div>
+            </div>
+            <div class="scene-card scene-code" aria-hidden="true">
+              <div class="scene-card-head"><span></span><span></span><span></span><small>build.js</small></div>
+              <div class="code-row"><i>01</i><b>const</b> idea = true;</div>
+              <div class="code-row"><i>02</i><b>while</b> (learning) {</div>
+              <div class="code-row indent"><i>03</i> create();</div>
+              <div class="code-row"><i>04</i>}</div>
+            </div>
+            <div class="scene-card scene-ai" aria-hidden="true">
+              <span class="scene-card-label">AI / VISION</span>
+              <div class="ai-orb"><i></i><i></i><i></i></div>
+              <strong>Patterns found</strong>
+              <small>MODEL READY <b></b></small>
+            </div>
+            <div class="scene-card scene-robot" aria-hidden="true">
+              <span class="scene-card-label">ROBOTICS / MOTION</span>
+              <div class="robot-line"><i></i><i></i><i></i></div>
+              <strong>Move with purpose.</strong>
+            </div>
+            <div class="scene-sticker sticker-one" aria-hidden="true">{ }</div>
+            <div class="scene-sticker sticker-two" aria-hidden="true">✳</div>
+            <div class="scene-sticker sticker-three" aria-hidden="true">↗</div>
+            <div class="scene-bottomline"><span>FULL-STACK</span><span>AI / ML</span><span>ROBOTICS</span></div>
           </div>
         </aside>
       </div>
@@ -102,7 +136,7 @@
                 <g class="clock-minute-hand" style="transform-origin:226px 76px">
                   <path d="M226 76 L229 57" stroke="#243159" stroke-width="2.1" stroke-linecap="round"/>
                 </g>
-                <circle cx="226" cy="76" r="3.1" fill="#ed91b8" stroke="#34365e" stroke-width="1"/>
+                <circle cx="226" cy="76" r="3.1" fill="#6da7f1" stroke="#34365e" stroke-width="1"/>
               </g>
             </svg>
           </div>
@@ -232,7 +266,7 @@
     </section>
 
     <section class="contact-section section-wrap" id="contact">
-      <div class="contact-panel" data-reveal><div><p class="eyebrow">HAVE AN IDEA OR WANT TO CONNECT?</p><h2>Let's make<br><em>something useful.</em></h2><p>I'm always interested in exchanging ideas, learning from other builders, and exploring interesting problems.</p></div><div class="contact-actions"><a class="contact-email" href="mailto:aayushraj070707@gmail.com">aayushraj070707@gmail.com <span>↗</span></a><a href="https://github.com/Aayush-Raj07" target="_blank" rel="noreferrer">GitHub ↗</a><a href="https://www.linkedin.com/in/aayushraj08/" target="_blank" rel="noreferrer">LinkedIn ↗</a><span class="contact-location">INDIA · OPEN TO GOOD CONVERSATIONS</span></div></div>
+      <div class="contact-panel" data-reveal><div><p class="eyebrow">HAVE AN IDEA OR WANT TO CONNECT?</p><h2>Let's make<br><em>something useful.</em></h2><p>I'm always interested in exchanging ideas, learning from other builders, and exploring interesting problems.</p></div><div class="contact-actions"><a class="contact-email" href="mailto:aayushraj070707@gmail.com">aayushraj070707@gmail.com <span>↗</span></a><a href="https://github.com/Aayush-Raj07" target="_blank" rel="noreferrer">GitHub ↗</a><a href="https://www.linkedin.com/in/aayushraj08/" target="_blank" rel="noreferrer">LinkedIn ↗</a><a href="assets/Aayush_Raj_Resume.pdf" download>Download resume ↗</a><span class="contact-location">INDIA · OPEN TO GOOD CONVERSATIONS</span></div></div>
       <footer class="footer"><a class="brand" href="#home"><span class="brand-mark">AR</span><span>AAYUSH RAJ</span></a><span>Designed around curiosity. Built with intent.</span><a href="#home">BACK TO TOP ↑</a></footer>
     </section>
   </main>

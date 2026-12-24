@@ -5,16 +5,21 @@ const nav=document.querySelector('.nav');
 menuButton?.addEventListener('click',()=>{const open=nav.classList.toggle('open');menuButton.setAttribute('aria-expanded',String(open));menuButton.textContent=open?'×':'☰'});
 nav?.querySelectorAll('a').forEach(link=>link.addEventListener('click',()=>{nav.classList.remove('open');menuButton?.setAttribute('aria-expanded','false');if(menuButton)menuButton.textContent='☰'}));
 
-// Natural portrait blink: one quick close/open every 15 seconds.
-// Skip it when the visitor prefers reduced motion or the tab is backgrounded.
-const portraitFrame = document.querySelector('.portrait-frame');
-const prefersReducedMotion = window.matchMedia('(prefers-reduced-motion: reduce)');
-if (portraitFrame && !prefersReducedMotion.matches) {
-  window.setInterval(() => {
-    if (document.visibilityState !== 'visible' || portraitFrame.classList.contains('is-blinking')) return;
-    portraitFrame.classList.add('is-blinking');
-    window.setTimeout(() => portraitFrame.classList.remove('is-blinking'), 145);
-  }, 15000);
+
+// Gentle pointer parallax for the animated hero scene.
+const heroScene = document.getElementById('heroMotionScene');
+if (heroScene && window.matchMedia('(pointer:fine)').matches && !window.matchMedia('(prefers-reduced-motion: reduce)').matches) {
+  heroScene.addEventListener('pointermove', event => {
+    const rect = heroScene.getBoundingClientRect();
+    const px = ((event.clientX - rect.left) / rect.width - 0.5) * 2;
+    const py = ((event.clientY - rect.top) / rect.height - 0.5) * 2;
+    heroScene.style.setProperty('--px', px.toFixed(3));
+    heroScene.style.setProperty('--py', py.toFixed(3));
+  });
+  heroScene.addEventListener('pointerleave', () => {
+    heroScene.style.setProperty('--px', '0');
+    heroScene.style.setProperty('--py', '0');
+  });
 }
 
 // Animated activity preview (decorative, not real user activity data).

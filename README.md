@@ -3,7 +3,7 @@
 Personal portfolio for **Aayush Raj** — developer, product builder, and robotics enthusiast based in India.
 
 - **Live Website (Vercel):** [aayush-raj-portfolio.vercel.app](https://aayush-raj-portfolio.vercel.app/)
-- **Résumé (PDF):** [Aayush-Raj-Resume.pdf](https://aayush-raj-portfolio.vercel.app/Aayush-Raj-Resume.pdf) ([file in repo](./public/Aayush-Raj-Resume.pdf))
+- **Résumé (PDF):** [Aayush_Raj_Resume.pdf](https://aayush-raj-portfolio.vercel.app/assets/Aayush_Raj_Resume.pdf) ([file in repo](./assets/Aayush_Raj_Resume.pdf) · [DOCX](./resume/Aayush_Raj_Resume.docx))
 
 ---
 
@@ -38,7 +38,7 @@ npm run build
 ## Connect
 
 - **Portfolio:** [aayush-raj-portfolio.vercel.app](https://aayush-raj-portfolio.vercel.app/)
-- **Résumé:** [Aayush-Raj-Resume.pdf](https://aayush-raj-portfolio.vercel.app/Aayush-Raj-Resume.pdf)
+- **Résumé:** [Aayush_Raj_Resume.pdf](https://aayush-raj-portfolio.vercel.app/assets/Aayush_Raj_Resume.pdf)
 - **GitHub:** [github.com/Aayush-Raj07](https://github.com/Aayush-Raj07)
 - **LinkedIn:** [linkedin.com/in/aayushraj08](https://www.linkedin.com/in/aayushraj08/)
 - **Email:** [aayushraj070707@gmail.com](mailto:aayushraj070707@gmail.com)
