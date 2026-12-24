@@ -1,48 +1,241 @@
 <!doctype html>
 <html lang="en">
-  <head>
-    <meta charset="UTF-8" />
-    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <meta name="theme-color" content="#14120f" />
-    <title>Aayush Raj — Full-Stack &amp; Mobile Developer</title>
-    <meta name="description" content="Aayush Raj is a full-stack and mobile developer in Delhi, India, building AI-powered web platforms and offline-first Android apps. Explore CropCareAI, FocusHero and Len-Den." />
-    <meta name="author" content="Aayush Raj" />
-    <meta name="robots" content="index, follow" />
-    <link rel="canonical" href="https://aayush-raj-portfolio.vercel.app/" />
-    <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
-    <link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png" />
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#fff4f8">
+  <meta name="description" content="Aayush Raj — developer, product builder and robotics enthusiast. I turn everyday problems into useful software.">
+  <title>Aayush Raj — Developer & Product Builder</title>
+  <link rel="icon" type="image/svg+xml" href="/favicon.svg">
+  <link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+  <div class="scroll-progress" aria-hidden="true"><span></span></div>
+  <div class="grain" aria-hidden="true"></div>
+  <header class="header">
+    <a class="brand" href="#home" aria-label="Aayush Raj home"><span class="brand-mark">AR</span><span>AAYUSH RAJ</span></a>
+    <nav class="nav" aria-label="Main navigation">
+      <a href="#work">Work</a><a href="#about">About</a><a href="#toolkit">Toolkit</a><a href="#opensource">Open source</a>
+    </nav>
+    <a class="nav-cta" href="#contact">Let's talk <span>↗</span></a>
+    <button class="menu-toggle" aria-label="Toggle navigation" aria-expanded="false">☰</button>
+  </header>
 
-    <meta property="og:type" content="website" />
-    <meta property="og:site_name" content="Aayush Raj — Portfolio" />
-    <meta property="og:url" content="https://aayush-raj-portfolio.vercel.app/" />
-    <meta property="og:title" content="Aayush Raj — Full-Stack &amp; Mobile Developer" />
-    <meta property="og:description" content="Aayush Raj is a full-stack and mobile developer in Delhi, India, building AI-powered web platforms and offline-first Android apps. Explore CropCareAI, FocusHero and Len-Den." />
-    <meta property="og:image" content="https://aayush-raj-portfolio.vercel.app/og-image.png" />
-    <meta property="og:image:width" content="1200" />
-    <meta property="og:image:height" content="630" />
-    <meta property="og:image:alt" content="Aayush Raj — I build software that actually ships. CropCareAI, FocusHero and Len-Den." />
-    <meta name="twitter:card" content="summary_large_image" />
-    <meta name="twitter:title" content="Aayush Raj — Full-Stack &amp; Mobile Developer" />
-    <meta name="twitter:description" content="Aayush Raj is a full-stack and mobile developer in Delhi, India, building AI-powered web platforms and offline-first Android apps. Explore CropCareAI, FocusHero and Len-Den." />
-    <meta name="twitter:image" content="https://aayush-raj-portfolio.vercel.app/og-image.png" />
-    <meta name="twitter:image:alt" content="Aayush Raj — I build software that actually ships. CropCareAI, FocusHero and Len-Den." />
-    <!-- route-jsonld -->
-  </head>
-  <body>
-    <div id="root"></div>
-    <noscript>
-      <div
-        style="max-width: 640px; margin: 64px auto; padding: 0 24px; color: #f2f0e7; font-family: system-ui, sans-serif; line-height: 1.6"
-      >
-        <h1 style="font-size: 28px; margin: 0 0 12px">Aayush Raj — Full-Stack &amp; Mobile Developer</h1>
-        <p>
-          This portfolio needs JavaScript to render. You can still explore my work on
-          <a href="https://github.com/Aayush-Raj07" style="color: #ff6b45">GitHub</a>, connect on
-          <a href="https://www.linkedin.com/in/aayushraj08/" style="color: #ff6b45">LinkedIn</a>, or
-          download my <a href="/Aayush-Raj-Resume.pdf" style="color: #ff6b45">résumé (PDF)</a>.
-        </p>
+  <main id="main">
+    <section class="hero section-wrap" id="home">
+      <div class="hero-topline"><span class="availability"><i></i> OPEN TO LEARNING & COLLABORATION</span><span class="mono">BASED IN INDIA · BUILDING EVERY DAY</span></div>
+      <div class="hero-layout">
+        <div class="hero-copy">
+          <p class="eyebrow">DEVELOPER / PRODUCT BUILDER / EXPERIMENTER</p>
+          <h1>Aayush<br>Raj<span class="lime">.</span></h1>
+          <p class="hero-intro">I build software that makes everyday problems easier to solve.</p>
+          <p class="hero-detail">I enjoy taking an idea from a real-life problem to a working product — experimenting with features, learning new tools, and figuring things out along the way.</p>
+          <div class="hero-actions"><a class="button button-lime" href="#work">Explore my work <span>↓</span></a><a class="button button-outline" href="https://github.com/Aayush-Raj07" target="_blank" rel="noreferrer">GitHub ↗</a></div>
+          <div class="hero-tags"><span>FULL-STACK DEVELOPMENT</span><span>PRODUCT ENGINEERING</span><span>ROBOTICS</span></div>
+        </div>
+        <aside class="hero-side portrait-hero" aria-label="Aayush illustrated portrait">
+          <div class="portrait-frame">
+            <img class="portrait-open-eyes" src="assets/aayush-cartoon.png" alt="Cartoon portrait of Aayush Raj" width="1254" height="1254" fetchpriority="high">
+            <img class="portrait-blink-layer" src="assets/aayush-eyes-closed-overlay.png" alt="" aria-hidden="true" width="1254" height="1254">
+            <span class="portrait-label">AAYUSH RAJ · BUILDER</span>
+            <span class="portrait-spark spark-one">✳</span><span class="portrait-spark spark-two">✦</span>
+          </div>
+        </aside>
       </div>
-    </noscript>
-    <script type="module" src="/src/main.tsx"></script>
-  </body>
+      <div class="hero-bottom"><span>SCROLL TO EXPLORE</span><span class="scroll-line"></span><span class="mono">01 / 05</span></div>
+    </section>
+
+    <section class="work-section section-wrap" id="work">
+      <div class="section-heading" data-reveal><div><p class="eyebrow">SELECTED WORK / 01</p><h2>Problems turned<br>into <em>products.</em></h2></div><p class="section-aside">A few things I've built by starting with a problem, exploring possible solutions, and making them real.</p></div>
+      <div class="project-grid" role="list" aria-label="Five projects. Scroll horizontally to view every project." tabindex="0">
+        <article class="project-card crop" data-reveal role="listitem">
+          <div class="project-art crop-art">
+            <img src="assets/cropcareai-bg.webp" width="282" height="120" alt="" loading="lazy">
+            <svg class="project-motion crop-motion" viewBox="0 0 282 120" aria-hidden="true" focusable="false">
+              <defs>
+                <linearGradient id="cropLeafA" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#b7dc71"/><stop offset=".58" stop-color="#74b84a"/><stop offset="1" stop-color="#3d7f43"/></linearGradient>
+                <linearGradient id="cropLeafB" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#c6e77c"/><stop offset=".55" stop-color="#78bd50"/><stop offset="1" stop-color="#377c47"/></linearGradient>
+                <linearGradient id="cropStem" x1="0" y1="0" x2="1" y2="0"><stop stop-color="#294f35"/><stop offset=".5" stop-color="#6f9e45"/><stop offset="1" stop-color="#274b35"/></linearGradient>
+              </defs>
+              <g class="crop-plant">
+                <path d="M88 121 C87 108 88 99 89 91" fill="none" stroke="url(#cropStem)" stroke-width="8" stroke-linecap="round"/>
+                <path d="M88 121 C87 108 88 99 89 91" fill="none" stroke="#a5c66a" stroke-opacity=".55" stroke-width="2" stroke-linecap="round"/>
+                <g class="crop-leaf crop-leaf-left">
+                  <path d="M89 96 C69 91 47 84 35 67 C27 56 26 48 28 43 C48 44 68 52 81 67 C90 78 95 89 89 96Z" fill="url(#cropLeafA)" stroke="#263b35" stroke-width="2.1" stroke-linejoin="round"/>
+                  <path d="M88 94 C69 78 51 61 30 45" fill="none" stroke="#365d38" stroke-width="1.8" stroke-linecap="round"/>
+                  <path d="M64 75 L48 74 M73 84 L59 88" fill="none" stroke="#d2e99a" stroke-opacity=".58" stroke-width="1.1" stroke-linecap="round"/>
+                </g>
+                <g class="crop-leaf crop-leaf-right">
+                  <path d="M88 96 C89 75 101 54 116 41 C129 30 143 27 156 28 C153 48 145 69 130 83 C117 94 101 99 88 96Z" fill="url(#cropLeafB)" stroke="#263b35" stroke-width="2.1" stroke-linejoin="round"/>
+                  <path d="M89 95 C109 75 130 52 154 29" fill="none" stroke="#315c39" stroke-width="1.8" stroke-linecap="round"/>
+                  <path d="M111 73 L119 55 M126 84 L140 68" fill="none" stroke="#d3e99b" stroke-opacity=".58" stroke-width="1.1" stroke-linecap="round"/>
+                </g>
+              </g>
+            </svg>
+          </div>
+          <div class="project-content"><div class="project-kicker"><span>01 / AI · FULL-STACK</span><span>WEB APP</span></div><h3>CropCareAI</h3><p class="project-lead">Helping growers understand what their plants need.</p><p class="project-description">An AI-powered crop-care platform where a user can upload a crop photo and get a plant-health diagnosis with practical guidance. Built to make useful agricultural information easier to access.</p><div class="feature-list"><span>Photo-based plant analysis</span><span>Multilingual experience</span><span>Diagnosis history</span></div><div class="stack"><span>Next.js</span><span>TypeScript</span><span>Gemini Vision</span><span>PostgreSQL</span><span>Drizzle ORM</span><span>Vercel</span></div><div class="project-links"><a href="https://cropcare-ai-topaz.vercel.app/" target="_blank" rel="noreferrer">Live project ↗</a><a href="https://github.com/Aayush-Raj07/cropcare-ai" target="_blank" rel="noreferrer">Source code ↗</a></div></div>
+        </article>
+        <article class="project-card focus" data-reveal role="listitem">
+          <div class="project-art focus-art">
+            <img src="assets/focushero.webp" width="282" height="120" alt="" loading="lazy">
+            <svg class="project-motion focus-motion" viewBox="0 0 282 120" aria-hidden="true" focusable="false">
+              <defs>
+                <radialGradient id="clockFaceFill" cx="38%" cy="28%" r="80%"><stop stop-color="#fff"/><stop offset="1" stop-color="#dfe5ff"/></radialGradient>
+                <filter id="clockGlow"><feGaussianBlur stdDeviation="3"/></filter>
+              </defs>
+              <g class="clock-artwork" transform="translate(-8 7)">
+                <circle cx="226" cy="76" r="28" fill="#9da5ff" opacity=".14" filter="url(#clockGlow)"/>
+                <circle cx="226" cy="76" r="27" fill="#18204c" stroke="#6d70aa" stroke-width="1.4"/>
+                <circle cx="226" cy="76" r="23.2" fill="url(#clockFaceFill)" stroke="#c2c5ed" stroke-width="1.2"/>
+                <g stroke="#30345e" stroke-width="1.5" stroke-linecap="round">
+                  <path d="M226 56 V60 M246 76 H242 M226 96 V92 M206 76 H210"/>
+                  <path d="M226 62 V64 M238 76 H240 M226 90 V88 M212 76 H214" stroke-width=".8" opacity=".55"/>
+                </g>
+                <g class="clock-hour-hand" style="transform-origin:226px 76px">
+                  <path d="M226 76 L239 68" stroke="#27315e" stroke-width="3.2" stroke-linecap="round"/>
+                </g>
+                <g class="clock-minute-hand" style="transform-origin:226px 76px">
+                  <path d="M226 76 L229 57" stroke="#243159" stroke-width="2.1" stroke-linecap="round"/>
+                </g>
+                <circle cx="226" cy="76" r="3.1" fill="#ed91b8" stroke="#34365e" stroke-width="1"/>
+              </g>
+            </svg>
+          </div>
+          <div class="project-content"><div class="project-kicker"><span>02 / PRODUCTIVITY · MOBILE</span><span>WEB + ANDROID</span></div><h3>FocusHero</h3><p class="project-lead">A personal tracker for turning intentions into consistency.</p><p class="project-description">I wanted a better way to track my own time, habits, and progress. So I built FocusHero: a year-view heatmap with activity targets, timers, streaks, reminders, and manual logging.</p><div class="feature-list"><span>Per-activity heatmaps</span><span>Timers & daily targets</span><span>Streaks & reminders</span></div><div class="stack"><span>React</span><span>Vite</span><span>TypeScript</span><span>Capacitor</span><span>PWA</span><span>Vitest</span></div><div class="project-links"><a href="https://focushero-omega.vercel.app/" target="_blank" rel="noreferrer">Live project ↗</a><a href="https://github.com/Aayush-Raj07/FocusHero" target="_blank" rel="noreferrer">Source code ↗</a><a href="https://github.com/Aayush-Raj07/FocusHero/releases" target="_blank" rel="noreferrer">Releases ↗</a></div></div>
+        </article>
+        <article class="project-card lenden" data-reveal role="listitem">
+          <div class="project-art lenden-art">
+            <img src="assets/lenden.webp" width="282" height="120" alt="" loading="lazy">
+            <svg class="project-motion lenden-motion" viewBox="0 0 282 120" aria-hidden="true" focusable="false">
+              <defs><linearGradient id="coinGold" x1="0" y1="0" x2=".9" y2="1"><stop stop-color="#fff1a3"/><stop offset=".45" stop-color="#f6c44f"/><stop offset="1" stop-color="#d99025"/></linearGradient></defs>
+              <g class="lenden-coin" style="transform-origin:163px 24px">
+                <ellipse cx="163" cy="40" rx="13" ry="3" fill="#702d56" opacity=".28"/>
+                <circle cx="163" cy="24" r="16" fill="#8a4b18" stroke="#58351e" stroke-width="1.6"/>
+                <circle cx="163" cy="22.5" r="14.5" fill="url(#coinGold)" stroke="#ffe08b" stroke-width="1.4"/>
+                <circle cx="163" cy="22.5" r="10.8" fill="none" stroke="#ba7924" stroke-width="1.25" opacity=".78"/>
+                <text x="163" y="27" text-anchor="middle" font-family="Georgia,serif" font-size="12" font-weight="700" fill="#946021">₹</text>
+              </g>
+            </svg>
+          </div>
+          <div class="project-content"><div class="project-kicker"><span>03 / FINTECH · ANDROID</span><span>MOBILE APP</span></div><h3>Len-Den</h3><p class="project-lead">Know who owes what, without keeping it all in your head.</p><p class="project-description">I kept running into the small but annoying problem of remembering who I had lent money to, whom I owed, and which transactions were settled. Lenden turns that into a simple personal ledger.</p><div class="feature-list"><span>Lending & repayment records</span><span>Group expense splits</span><span>Offline-first data</span></div><div class="stack"><span>React Native</span><span>Expo</span><span>TypeScript</span><span>SQLite</span><span>Zod</span><span>Jest</span></div><div class="project-links"><a href="https://github.com/Aayush-Raj07/Lenden" target="_blank" rel="noreferrer">Source code ↗</a><a href="https://github.com/Aayush-Raj07/Lenden/releases" target="_blank" rel="noreferrer">Android APK ↓</a></div></div>
+        </article>
+        <article class="project-card robotics" data-reveal role="listitem">
+          <div class="project-art robotics-art">
+            <svg class="project-motion robot-motion" viewBox="0 0 282 120" role="img" aria-label="An articulated robotic arm that moves when this project card is hovered" focusable="false">
+              <defs>
+                <linearGradient id="robotBg" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#17142e"/><stop offset=".52" stop-color="#2c1d4a"/><stop offset="1" stop-color="#13152e"/></linearGradient>
+                <linearGradient id="robotMetal" x1="0" y1="0" x2=".2" y2="1"><stop stop-color="#f0dfff"/><stop offset=".44" stop-color="#b99be9"/><stop offset="1" stop-color="#7860b6"/></linearGradient>
+                <linearGradient id="robotHighlight" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#fff"/><stop offset="1" stop-color="#bda6f2"/></linearGradient>
+                <linearGradient id="robotBase" x1="0" y1="0" x2="0" y2="1"><stop stop-color="#c2a8f2"/><stop offset="1" stop-color="#67569a"/></linearGradient>
+                <filter id="robotGlow"><feGaussianBlur stdDeviation="5"/></filter>
+              </defs>
+              <rect width="282" height="120" fill="url(#robotBg)"/>
+              <circle cx="153" cy="31" r="48" fill="#7d53c3" opacity=".13" filter="url(#robotGlow)"/>
+              <g fill="#bb9cff" opacity=".65"><circle cx="34" cy="30" r="1.1"/><circle cx="47" cy="56" r=".8"/><circle cx="244" cy="28" r="1"/><circle cx="258" cy="49" r=".8"/><circle cx="184" cy="10" r=".8"/></g>
+              <path d="M0 101 C48 96 87 100 130 99 S232 98 282 102" fill="none" stroke="#7553a6" stroke-width="2" opacity=".5"/>
+              <path d="M0 108 C70 103 145 108 282 105" fill="none" stroke="#b184e9" stroke-width="1" opacity=".22"/>
+              <ellipse cx="83" cy="111" rx="37" ry="7" fill="#8b5ad2" opacity=".25" filter="url(#robotGlow)"/>
+              <g class="robot-base">
+                <path d="M59 108 Q59 99 69 96 L99 96 Q109 99 109 108 L106 120 H62Z" fill="url(#robotBase)" stroke="#33264e" stroke-width="3"/>
+                <ellipse cx="84" cy="99" rx="27" ry="8" fill="#cbb4f2" stroke="#49386f" stroke-width="3"/>
+                <ellipse cx="84" cy="98" rx="16" ry="4" fill="#8168b9" opacity=".8"/>
+              </g>
+              <path d="M84 99 L84 57" stroke="#30264d" stroke-width="22" stroke-linecap="round"/>
+              <path d="M84 99 L84 57" stroke="url(#robotMetal)" stroke-width="15" stroke-linecap="round"/>
+              <path d="M81 94 L81 62" stroke="url(#robotHighlight)" stroke-width="2.3" stroke-linecap="round" opacity=".75"/>
+              <path d="M84 57 L151 21" stroke="#30264d" stroke-width="22" stroke-linecap="round"/>
+              <path d="M84 57 L151 21" stroke="url(#robotMetal)" stroke-width="15" stroke-linecap="round"/>
+              <path d="M91 52 L146 23" stroke="url(#robotHighlight)" stroke-width="2.4" stroke-linecap="round" opacity=".75"/>
+              <g class="robot-joint robot-shoulder">
+                <circle cx="84" cy="57" r="15" fill="#30264d" stroke="#1a1630" stroke-width="3"/>
+                <circle cx="84" cy="57" r="11.5" fill="url(#robotMetal)" stroke="#6a559c" stroke-width="1.8"/>
+                <circle cx="84" cy="57" r="5.2" fill="#5b4a8e" stroke="#eadbff" stroke-width="1.7"/>
+              </g>
+              <g class="robot-joint robot-elbow">
+                <circle cx="151" cy="21" r="15" fill="#30264d" stroke="#17142c" stroke-width="3"/>
+                <circle cx="151" cy="21" r="11.5" fill="url(#robotMetal)" stroke="#6e59a1" stroke-width="1.8"/>
+                <circle cx="151" cy="21" r="5.1" fill="#5b4a8e" stroke="#f2e7ff" stroke-width="1.6"/>
+              </g>
+              <g class="robot-forearm" style="transform-origin:151px 21px">
+                <path d="M151 21 L205 64" stroke="#30264d" stroke-width="19" stroke-linecap="round"/>
+                <path d="M151 21 L205 64" stroke="url(#robotMetal)" stroke-width="12.5" stroke-linecap="round"/>
+                <path d="M157 24 L199 59" stroke="url(#robotHighlight)" stroke-width="2" stroke-linecap="round" opacity=".82"/>
+                <g class="robot-joint">
+                  <circle cx="205" cy="64" r="10" fill="#30264d" stroke="#17142c" stroke-width="2"/>
+                  <circle cx="205" cy="64" r="7.2" fill="url(#robotMetal)" stroke="#6e59a1" stroke-width="1.5"/>
+                  <circle cx="205" cy="64" r="3.1" fill="#5b4a8e" stroke="#efe4ff" stroke-width="1"/>
+                </g>
+                <g class="robot-gripper" style="transform-origin:205px 64px">
+                  <path d="M205 64 L208 80" stroke="#30264d" stroke-width="10" stroke-linecap="round"/>
+                  <path d="M205 64 L208 80" stroke="url(#robotMetal)" stroke-width="6" stroke-linecap="round"/>
+                  <path d="M208 80 C202 84 197 90 196 98" fill="none" stroke="#30264d" stroke-width="7" stroke-linecap="round"/>
+                  <path d="M208 80 C202 84 197 90 196 98" fill="none" stroke="url(#robotMetal)" stroke-width="4.2" stroke-linecap="round"/>
+                  <path d="M208 80 C216 84 221 90 222 98" fill="none" stroke="#30264d" stroke-width="7" stroke-linecap="round"/>
+                  <path d="M208 80 C216 84 221 90 222 98" fill="none" stroke="url(#robotMetal)" stroke-width="4.2" stroke-linecap="round"/>
+                  <path d="M196 98 L191 101 M222 98 L227 101" stroke="#d9c8ff" stroke-width="2.3" stroke-linecap="round"/>
+                </g>
+              </g>
+            </svg>
+          </div>
+          <div class="project-content"><div class="project-kicker"><span>04 / ROBOTICS · MECHANISM</span><span>TEAM OF 4</span></div><h3>Spring-assisted Elbow</h3><p class="project-lead">Exploring passive support for human movement.</p><p class="project-description">An academic robotics exploration of a passive, iso-elastic upper-limb mechanism designed to help compensate for the effect of gravity. The current focus is understanding the mechanism, studying the design, and developing the CAD concept.</p><div class="feature-list"><span>Human-inspired mechanism study</span><span>Gravity compensation concept</span><span>CAD and prototype exploration</span></div><div class="stack"><span>Fusion 360</span><span>Mechanical design</span><span>Spring mechanism</span><span>Prototyping</span></div><div class="project-links"><span class="project-status">ACADEMIC EXPLORATION · IN PROGRESS</span></div></div>
+        </article>
+        <article class="project-card game" data-reveal role="listitem">
+          <div class="project-art game-art">
+            <img src="assets/beyond-rainbow.webp" width="282" height="120" alt="" loading="lazy">
+            <svg class="project-motion rainbow-motion" viewBox="0 0 282 120" aria-hidden="true" focusable="false">
+              <path class="rainbow-shine" d="M83 92 C101 57 123 24 148 16 C181 8 210 27 234 62" fill="none" stroke="#fff" stroke-width="2.4" stroke-linecap="round" stroke-dasharray="14 86" pathLength="100" opacity="0"/>
+              <path class="rainbow-sparkle" d="M46 40 L48 34 L50 40 L56 42 L50 44 L48 50 L46 44 L40 42Z" fill="#fff" opacity=".7"/>
+            </svg>
+          </div>
+          <div class="project-content"><div class="project-kicker"><span>05 / GAME · COLLABORATION</span><span>3-PERSON TEAM</span></div><h3>Beyond the Rainbow</h3><p class="project-lead">A tiny platformer with a colourful adventure.</p><p class="project-description">A collaborative fantasy platformer created with two teammates for the js13kGames 2026 competition. The game follows a cursed unicorn on a quest to reclaim seven lost colours.</p><div class="feature-list"><span>Browser-based platform game</span><span>Collaborative team build</span><span>13 KB game-jam constraint</span></div><div class="stack"><span>JavaScript</span><span>HTML</span><span>Game development</span><span>Team collaboration</span></div><div class="project-links"><a href="https://github.com/Aayush-Raj07/Beyond-the-Rainbows" target="_blank" rel="noreferrer">Team repository ↗</a></div></div>
+        </article>
+      </div>
+      <p class="project-footnote"><span>✳</span> These projects reflect how I like to work: start with a real problem, experiment, and keep improving the solution.</p>
+    </section>
+
+    <section class="signal-strip section-wrap" aria-label="Developer activity" data-reveal>
+      <div><strong>05</strong><span>PROJECTS & EXPLORATIONS</span></div><i></i><div><strong>17</strong><span>PUBLIC REPOSITORIES</span></div><i></i><div><strong>OPEN</strong><span>TO COLLABORATION & LEARNING</span></div>
+    </section>
+
+    <section class="about-section section-wrap" id="about">
+      <div class="section-heading" data-reveal><div><p class="eyebrow">A LITTLE ABOUT ME / 02</p><h2>Curiosity is my<br><em>starting point.</em></h2></div><p class="section-aside">I learn best by making things, testing ideas, and understanding why something works — or doesn't.</p></div>
+      <div class="about-layout" data-reveal>
+        <div class="about-story"><p class="about-big">I'm Aayush, a student at <strong>Newton School of Technology</strong> who enjoys turning everyday friction into useful software.</p><p>My projects often begin with something I personally wish worked better. I wanted to track my time and habits, so I started FocusHero. I wanted a reliable way to remember lending and borrowing, so I built Lenden. I like that moment when a feature I've been experimenting with finally makes a problem easier.</p><p>I enjoy working independently and taking an idea from the first sketch to a usable product. At the same time, I'm interested in learning from other builders and contributing to projects beyond my own.</p><div class="about-quote">“Build it, try it, learn from it, make it better.”</div></div>
+        <div class="principle-grid"><div class="principle"><span>01</span><h3>Problem-first</h3><p>Look for the friction before choosing the technology.</p></div><div class="principle"><span>02</span><h3>Experiment often</h3><p>Try new features and see whether they genuinely help.</p></div><div class="principle"><span>03</span><h3>Own the process</h3><p>Enjoy taking responsibility from idea to working build.</p></div><div class="principle"><span>04</span><h3>Keep learning</h3><p>Explore software, open source, and the world of robotics.</p></div></div>
+      </div>
+    </section>
+
+    <section class="toolkit-section section-wrap" id="toolkit">
+      <div class="section-heading" data-reveal><div><p class="eyebrow">TOOLS I WORK WITH / 03</p><h2>My current<br><em>toolkit.</em></h2></div><p class="section-aside">Technologies I've used while building projects and learning through hands-on work.</p></div>
+      <div class="toolkit-grid" data-reveal>
+        <div class="toolkit-card"><span class="tool-icon">⌘</span><h3>Frontend & web</h3><p>Building responsive interfaces and complete web experiences.</p><div class="stack"><span>React</span><span>Next.js</span><span>Vite</span><span>TypeScript</span><span>Tailwind CSS</span></div></div>
+        <div class="toolkit-card"><span class="tool-icon">▣</span><h3>Mobile development</h3><p>Creating practical mobile and offline-first applications.</p><div class="stack"><span>React Native</span><span>Expo</span><span>Capacitor</span><span>SQLite</span><span>PWA</span></div></div>
+        <div class="toolkit-card"><span class="tool-icon">⌁</span><h3>Backend & data</h3><p>Working with application data, APIs, and persistence.</p><div class="stack"><span>PostgreSQL</span><span>Neon</span><span>Drizzle ORM</span><span>REST APIs</span><span>Zod</span></div></div>
+        <div class="toolkit-card"><span class="tool-icon">✳</span><h3>AI & tools</h3><p>Exploring AI-powered features and modern developer workflows.</p><div class="stack"><span>Gemini Vision</span><span>Git</span><span>GitHub</span><span>Vercel</span><span>GitHub Actions</span></div></div>
+      </div>
+      <div class="learning-strip"><span class="learning-label">ALSO EXPLORING</span><span>ROBOTICS</span><span>HARDWARE + SOFTWARE</span><span>PRODUCT ENGINEERING</span></div>
+    </section>
+
+    <section class="opensource-section section-wrap" id="opensource">
+      <div class="section-heading" data-reveal><div><p class="eyebrow">LEARNING IN PUBLIC / 04</p><h2>Open source<br><em>and beyond.</em></h2></div><p class="section-aside">I want to become a consistent open-source contributor. These are places where I'm learning to collaborate, read existing code, and contribute thoughtfully.</p></div>
+      <div class="oss-card" data-reveal><div class="oss-mark">GH</div><div class="oss-copy"><p class="eyebrow">C++ PRACTICE & CONTRIBUTIONS</p><h3>Exercism C++</h3><p>Working through C++ exercises and contributing improvements such as documentation, examples, and test corrections.</p><div class="oss-tags"><span>Pull request #34</span><span>#35</span><span>#36</span><span>#37</span></div></div><a class="oss-link" href="https://github.com/Aayush-Raj07/exercism-cpp" target="_blank" rel="noreferrer">View repository ↗</a></div>
+      <div class="oss-card secondary-oss"><div class="oss-mark">⌘</div><div class="oss-copy"><p class="eyebrow">COMMUNITY CONTRIBUTION</p><h3>Open Source Lab</h3><p>Learning how to work with contribution guidelines, maintainers, branches, and pull request reviews.</p></div><a class="oss-link" href="https://github.com/mishrsoumitra/open-source-lab/pull/133" target="_blank" rel="noreferrer">View contribution ↗</a></div>
+    </section>
+
+    <section class="future-section section-wrap">
+      <div class="future-card" data-reveal><p class="eyebrow">WHAT I'M WORKING TOWARDS / 05</p><h2>Build useful things.<br><em>Then build something bigger.</em></h2><div class="future-points"><span><b>01</b> Become a stronger full-stack engineer</span><span><b>02</b> Build and grow my own startup</span><span><b>03</b> Become an active open-source contributor</span><span><b>04</b> Explore robotics and real-world systems</span></div></div>
+    </section>
+
+    <section class="contact-section section-wrap" id="contact">
+      <div class="contact-panel" data-reveal><div><p class="eyebrow">HAVE AN IDEA OR WANT TO CONNECT?</p><h2>Let's make<br><em>something useful.</em></h2><p>I'm always interested in exchanging ideas, learning from other builders, and exploring interesting problems.</p></div><div class="contact-actions"><a class="contact-email" href="mailto:aayushraj070707@gmail.com">aayushraj070707@gmail.com <span>↗</span></a><a href="https://github.com/Aayush-Raj07" target="_blank" rel="noreferrer">GitHub ↗</a><a href="https://www.linkedin.com/in/aayushraj08/" target="_blank" rel="noreferrer">LinkedIn ↗</a><span class="contact-location">INDIA · OPEN TO GOOD CONVERSATIONS</span></div></div>
+      <footer class="footer"><a class="brand" href="#home"><span class="brand-mark">AR</span><span>AAYUSH RAJ</span></a><span>Designed around curiosity. Built with intent.</span><a href="#home">BACK TO TOP ↑</a></footer>
+    </section>
+  </main>
+  <script src="script.js"></script>
+</body>
 </html>
